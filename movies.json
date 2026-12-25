@@ -1,5 +1,89 @@
 [
   {
+    "id": "doctor-strange-tv-film-1978",
+    "title": "Dr. Strange",
+    "year": 1978,
+    "quality": "Marvel Legacy",
+    "saga": "Marvel TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Dr. Strange သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Universal Television",
+    "characters": []
+  },
+  {
+    "id": "spider-man-strikes-back-1978",
+    "title": "Spider-Man Strikes Back",
+    "year": 1978,
+    "quality": "Marvel Legacy",
+    "saga": "Spider-Man TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Spider-Man Strikes Back သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "CBS",
+    "characters": []
+  },
+  {
+    "id": "captain-america-tv-film-1979",
+    "title": "Captain America",
+    "year": 1979,
+    "quality": "Marvel Legacy",
+    "saga": "Marvel TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Captain America သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Universal Television",
+    "characters": []
+  },
+  {
+    "id": "captain-america-death-too-soon-1979",
+    "title": "Captain America II: Death Too Soon",
+    "year": 1979,
+    "quality": "Marvel Legacy",
+    "saga": "Marvel TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Captain America II: Death Too Soon သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Universal Television",
+    "characters": []
+  },
+  {
+    "id": "dracula-sovereign-of-the-damned-1980",
+    "title": "Dracula: Sovereign of the Damned",
+    "year": 1980,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Anime / TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Dracula: Sovereign of the Damned သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Toei Animation",
+    "characters": []
+  },
+  {
+    "id": "spider-man-dragons-challenge-1981",
+    "title": "Spider-Man: The Dragon's Challenge",
+    "year": 1981,
+    "quality": "Marvel Legacy",
+    "saga": "Spider-Man TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Spider-Man: The Dragon's Challenge သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "CBS",
+    "characters": []
+  },
+  {
+    "id": "kyofu-frankenstein-1981",
+    "title": "The Monster of Frankenstein",
+    "year": 1981,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Anime / TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "The Monster of Frankenstein သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Toei Animation",
+    "characters": []
+  },
+  {
     "id": "howard-the-duck-1986",
     "title": "Howard the Duck",
     "year": 1986,
@@ -12,6 +96,18 @@
     "characters": []
   },
   {
+    "id": "generation-x-1996",
+    "title": "Generation X",
+    "year": 1996,
+    "quality": "Marvel Legacy",
+    "saga": "Marvel TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Generation X သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
     "id": "blade-1998",
     "title": "Blade",
     "year": 1998,
@@ -21,6 +117,18 @@
     "synopsis": "လူသားတစ်ဝက်၊ သွေးစုပ်ဖုတ်ကောင်တစ်ဝက်ဖြစ်တဲ့ Blade ဟာ လူသားတွေကို ခြိမ်းခြောက်နေတဲ့ သွေးစုပ်ဖုတ်ကောင်အဖွဲ့ကို တားဆီးဖို့ ကြိုးစားပါတယ်။",
     "msg_id": null,
     "productionCompany": "New Line Cinema",
+    "characters": []
+  },
+  {
+    "id": "nick-fury-agent-of-shield-1998",
+    "title": "Nick Fury: Agent of S.H.I.E.L.D.",
+    "year": 1998,
+    "quality": "Marvel Legacy",
+    "saga": "Marvel TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Nick Fury: Agent of S.H.I.E.L.D. သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
     "characters": []
   },
   {
@@ -156,6 +264,42 @@
     "characters": []
   },
   {
+    "id": "man-thing-2005",
+    "title": "Man-Thing",
+    "year": 2005,
+    "quality": "Marvel Legacy",
+    "saga": "Marvel TV Film",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Man-Thing သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Lionsgate",
+    "characters": []
+  },
+  {
+    "id": "ultimate-avengers-2-2006",
+    "title": "Ultimate Avengers 2: Rise of the Panther",
+    "year": 2006,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Animated Features",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Avengers အဖွဲ့ဟာ Wakanda နဲ့ ဆက်စပ်နေတဲ့ အန္တရာယ်ကို ရင်ဆိုင်ကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios / Lionsgate",
+    "characters": []
+  },
+  {
+    "id": "ultimate-avengers-2006",
+    "title": "Ultimate Avengers: The Movie",
+    "year": 2006,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Animated Features",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Captain America နဲ့ Avengers အဖွဲ့ဟာ ကမ္ဘာမြေကို ခြိမ်းခြောက်လာတဲ့ ပြင်ပအန္တရာယ်ကို တားဆီးဖို့ စုစည်းကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios / Lionsgate",
+    "characters": []
+  },
+  {
     "id": "x-men-last-stand-2006",
     "title": "X-Men: The Last Stand",
     "year": 2006,
@@ -165,6 +309,18 @@
     "synopsis": "Mutants တွေရဲ့ စွမ်းအားကို ပြောင်းလဲပေးနိုင်တဲ့ ကုသမှုတစ်ခု ပေါ်လာရာက X-Men အဖွဲ့အတွင်း သဘောထားကွဲလွဲမှုတွေ ဖြစ်လာပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "doctor-strange-sorcerer-supreme-2007",
+    "title": "Doctor Strange: The Sorcerer Supreme",
+    "year": 2007,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Animated Features",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Stephen Strange ဟာ မှော်ပညာလောကထဲ ဝင်ရောက်လာပြီး Sorcerer Supreme ဖြစ်လာဖို့ လေ့ကျင့်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios / Lionsgate",
     "characters": []
   },
   {
@@ -201,6 +357,18 @@
     "synopsis": "Peter Parker ဟာ ကိုယ့်အတွင်းစိတ်နဲ့ ဆက်စပ်တဲ့ စိန်ခေါ်မှုတွေအပြင် ရန်သူအသစ်တွေကိုပါ ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "invincible-iron-man-2007",
+    "title": "The Invincible Iron Man",
+    "year": 2007,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Animated Features",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Tony Stark ဟာ ရှေးဟောင်းလျှို့ဝှက်ချက်တစ်ခုနဲ့ Mandarin ရဲ့ ခြိမ်းခြောက်မှုကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios / Lionsgate",
     "characters": []
   },
   {
@@ -282,6 +450,18 @@
     "characters": [
       "iron-man"
     ]
+  },
+  {
+    "id": "next-avengers-heroes-of-tomorrow-2008",
+    "title": "Next Avengers: Heroes of Tomorrow",
+    "year": 2008,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Animated Features",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Avengers မျိုးဆက်သစ် လူငယ်သူရဲကောင်းတွေဟာ ကမ္ဘာကြီးကို ကာကွယ်ဖို့ စုစည်းကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios / Lionsgate",
+    "characters": []
   },
   {
     "id": "punisher-war-zone-2008",
@@ -375,6 +555,18 @@
     ]
   },
   {
+    "id": "hulk-vs-2009",
+    "title": "Hulk Vs.",
+    "year": 2009,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Animated Features",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Hulk ဟာ Thor နဲ့ Wolverine တို့နဲ့ သီးခြားဇာတ်လမ်းနှစ်ခုမှာ ရင်ဆိုင်တွေ့ဆုံပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Animation",
+    "characters": []
+  },
+  {
     "id": "x-men-origins-wolverine-2009",
     "title": "X-Men Origins: Wolverine",
     "year": 2009,
@@ -463,6 +655,18 @@
     "characters": [
       "iron-man"
     ]
+  },
+  {
+    "id": "planet-hulk-2010",
+    "title": "Planet Hulk",
+    "year": 2010,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Animated Features",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Hulk ဟာ Sakaar ဂြိုဟ်ပေါ်မှာ စစ်သည်တစ်ဦးအဖြစ် ရှင်သန်ပြီး လွတ်မြောက်ရေးကို ကြိုးစားပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Animation",
+    "characters": []
   },
   {
     "id": "captain-america-first-avenger-2011",
@@ -635,6 +839,18 @@
     ]
   },
   {
+    "id": "thor-tales-of-asgard-2011",
+    "title": "Thor: Tales of Asgard",
+    "year": 2011,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Animated Features",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "လူငယ် Thor နဲ့ Loki တို့ဟာ Asgard ရဲ့ အနာဂတ်နဲ့ ဆက်စပ်တဲ့ စွန့်စားခန်းတစ်ခုကို စတင်ကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Animation",
+    "characters": []
+  },
+  {
     "id": "x-men-first-class-2011",
     "title": "X-Men: First Class",
     "year": 2011,
@@ -763,6 +979,18 @@
     ]
   },
   {
+    "id": "iron-man-hulk-heroes-united-2013",
+    "title": "Iron Man & Hulk: Heroes United",
+    "year": 2013,
+    "quality": "Marvel Animation",
+    "saga": "Heroes United",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Iron Man နဲ့ Hulk တို့ဟာ အန္တရာယ်ရှိတဲ့ စွမ်းအင်သတ္တဝါတစ်ကောင်ကို တားဆီးဖို့ ပူးပေါင်းကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Animation",
+    "characters": []
+  },
+  {
     "id": "iron-man-3-2013",
     "title": "Iron Man 3",
     "year": 2013,
@@ -818,6 +1046,18 @@
       "iron-man",
       "avengers"
     ]
+  },
+  {
+    "id": "iron-man-rise-of-technovore-2013",
+    "title": "Iron Man: Rise of Technovore",
+    "year": 2013,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Anime",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Iron Man ဟာ နည်းပညာအသစ်တစ်ခုနဲ့ ဆက်စပ်နေတဲ့ ခြိမ်းခြောက်မှုကို စုံစမ်းပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Madhouse",
+    "characters": []
   },
   {
     "id": "the-wolverine-2013",
@@ -887,6 +1127,18 @@
     "characters": [
       "thor"
     ]
+  },
+  {
+    "id": "avengers-confidential-2014",
+    "title": "Avengers Confidential: Black Widow & Punisher",
+    "year": 2014,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Anime",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Black Widow နဲ့ Punisher တို့ဟာ လျှို့ဝှက်မစ်ရှင်တစ်ခုမှာ ပူးပေါင်းရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Madhouse",
+    "characters": []
   },
   {
     "id": "big-hero-6-2014",
@@ -1009,6 +1261,18 @@
     "distributor": "Walt Disney Studios Motion Pictures",
     "country": "United States",
     "originalLanguage": "English",
+    "characters": []
+  },
+  {
+    "id": "iron-man-captain-america-heroes-united-2014",
+    "title": "Iron Man & Captain America: Heroes United",
+    "year": 2014,
+    "quality": "Marvel Animation",
+    "saga": "Heroes United",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Iron Man နဲ့ Captain America တို့ဟာ အန္တရာယ်တစ်ခုကို တားဆီးဖို့ ပူးပေါင်းကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Animation",
     "characters": []
   },
   {
@@ -1160,7 +1424,7 @@
   },
   {
     "id": "fantastic-four-2015",
-    "title": "Fantastic Four-2015",
+    "title": "Fantastic Four",
     "year": 2015,
     "quality": "Marvel Legacy",
     "saga": "Fox Fantastic Four Universe",
@@ -1168,6 +1432,18 @@
     "synopsis": "အခြားကမ္ဘာတစ်ခုကို စူးစမ်းတဲ့ လူငယ်သိပ္ပံပညာရှင်တွေဟာ မမျှော်လင့်ထားတဲ့ စွမ်းအားတွေ ရရှိလာကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "marvel-super-hero-adventures-frost-fight-2015",
+    "title": "Marvel Super Hero Adventures: Frost Fight!",
+    "year": 2015,
+    "quality": "Marvel Animation",
+    "saga": "Animated Feature",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Marvel သူရဲကောင်းတွေဟာ အားလပ်ရက်ကာလမှာ ဖြစ်ပေါ်လာတဲ့ အန္တရာယ်ကို ရင်ဆိုင်ကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Animation",
     "characters": []
   },
   {
@@ -1298,6 +1574,18 @@
     "distributor": "Walt Disney Studios Motion Pictures",
     "country": "United States",
     "originalLanguage": "English",
+    "characters": []
+  },
+  {
+    "id": "hulk-where-monsters-dwell-2016",
+    "title": "Hulk: Where Monsters Dwell",
+    "year": 2016,
+    "quality": "Marvel Animation",
+    "saga": "Animated Feature",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Hulk ဟာ အိပ်မက်ကမ္ဘာနဲ့ ဆက်စပ်နေတဲ့ သတ္တဝါအန္တရာယ်ကို တားဆီးဖို့ ကြိုးစားပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Animation",
     "characters": []
   },
   {
@@ -1697,6 +1985,18 @@
     "synopsis": "Deadpool ဟာ အဖွဲ့အသစ်တစ်ခု ဖွဲ့စည်းပြီး လူငယ် Mutant တစ်ဦးရဲ့ အနာဂတ်ကို ကာကွယ်ဖို့ ကြိုးစားပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "marvel-rising-secret-warriors-2018",
+    "title": "Marvel Rising: Secret Warriors",
+    "year": 2018,
+    "quality": "Marvel Animation",
+    "saga": "Marvel Rising",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "စွမ်းအားရှိတဲ့ လူငယ်သူရဲကောင်းတွေဟာ Secret Warriors အဖွဲ့အဖြစ် စုစည်းလာကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Animation",
     "characters": []
   },
   {
