@@ -12,36 +12,11 @@
 @media(max-width:700px){.top{height:58px}.topright{display:none}.hero{padding:38px 18px 32px;min-height:auto}.hero-inner{grid-template-columns:112px minmax(0,1fr);gap:17px;align-items:center}.title{font-size:36px;margin:9px 0 11px}.overview{font-size:11px;line-height:1.75}.chip{font-size:9px;padding:6px 7px}.poster{border-radius:7px}.actions{margin-top:14px}.btn{padding:9px 10px;font-size:9px}.info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.person{flex:0 0 82px;width:82px;min-width:82px}.cast-grid{gap:10px}.credits-grid{grid-template-columns:1fr}main{padding-top:27px}.section h2{font-size:23px}}
 @media(max-width:360px){.hero-inner{grid-template-columns:90px minmax(0,1fr);gap:12px}.title{font-size:30px}.facts{gap:5px}}
 
-:root[data-theme="light"]{--bg:#f4f5f7;--panel:#fff;--panel2:#eef0f3;--text:#17191d;--muted:#626873;--line:#00000018}
-:root[data-theme="light"] body{background:var(--bg);color:var(--text)}
-:root[data-theme="light"] .top{background:#f4f5f7ed}
-:root[data-theme="light"] .brand{color:#17191d}
-:root[data-theme="light"] .back,:root[data-theme="light"] .topright{color:#626873}
-:root[data-theme="light"] .hero{background:#f4f5f7}
-:root[data-theme="light"] .backdrop{opacity:.15}
-:root[data-theme="light"] .shade{background:linear-gradient(90deg,#f4f5f7 0%,#f4f5f7df 48%,#f4f5f780 100%),linear-gradient(0deg,#f4f5f7 0%,transparent 72%)}
-:root[data-theme="light"] .overview{color:#4c535e}
-:root[data-theme="light"] .chip{color:#414751;background:#ffffffc9;border-color:#00000020}
-:root[data-theme="light"] .btn:not(.primary){color:#303640;background:#fff;border-color:#00000020}
-:root[data-theme="light"] .info,:root[data-theme="light"] .credit{background:#fff;border-color:#00000018}
-:root[data-theme="light"] .label,:root[data-theme="light"] .credit span:first-child{color:#737985}
-:root[data-theme="light"] .value,:root[data-theme="light"] .credit span:last-child{color:#303640}
-:root[data-theme="light"] .cast-grid{scrollbar-color:#b6bbc4 #e5e7eb}
-:root[data-theme="light"] .cast-grid::-webkit-scrollbar-track{background:#e5e7eb}
-:root[data-theme="light"] .cast-grid::-webkit-scrollbar-thumb{background:#b6bbc4}
-:root[data-theme="light"] .photo-placeholder{background:linear-gradient(145deg,#e9ebef,#dfe2e7);color:#626873}
-:root[data-theme="light"] .footer{background:#e9ebef;color:#626873}
-:root[data-theme="light"] .footer-brand,:root[data-theme="light"] .footer-heading{color:#17191d}
-:root[data-theme="light"] .footer-desc,:root[data-theme="light"] .footer-links a{color:#626873}
-:root[data-theme="light"] .footer-bottom{border-color:#00000018}
-.theme-toggle{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border:1px solid #ffffff25;border-radius:10px;background:#ffffff10;color:#f5f5f5;font-size:17px;line-height:1}
-:root[data-theme="light"] .theme-toggle{color:#20242a;background:#fff;border-color:#00000022}
 
 </style>
 </head>
 <body>
-<script>(function(){try{var t=localStorage.getItem("mcu-hub-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<header class="top"><a class="brand" href="./index.html">MCU <b>Hub</b></a><a class="back" href="./index.html">← Back to catalog</a><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">☀</button><div class="topright">MOVIE PROFILE</div></header>
+<header class="top"><a class="brand" href="./index.html">MCU <b>Hub</b></a><a class="back" href="./index.html">← Back to catalog</a><div class="topright">MOVIE PROFILE</div></header>
 <div id="app"><div style="padding:70px 20px;text-align:center;color:#999">Loading movie details…</div></div>
 <footer class="footer"><div class="footer-main"><div class="footer-brand-block"><div class="footer-brand">MCU <b>Hub</b></div><div class="footer-creator">Created &amp; Developed by <strong>Hein Min Khant</strong></div><div class="footer-desc">Explore the Marvel Cinematic Universe — movies, phases, sagas, cast and filmmaking details in one place.</div></div><div><div class="footer-heading">EXPLORE</div><nav class="footer-links"><a href="./index.html">Home</a><a href="./index.html#catalog">All Movies</a><a href="./index.html#phases">MCU Phases</a><a href="./index.html#phases">Sagas</a></nav></div><div><div class="footer-heading">INFORMATION</div><nav class="footer-links"><a href="https://github.com/khantme8-ops/mcu-hub#readme" target="_blank" rel="noopener">About MCU Hub</a><a href="https://github.com/khantme8-ops/mcu-hub/issues" target="_blank" rel="noopener">Contact</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a></nav></div></div><div class="footer-bottom"><div>© 2026 <strong>MCU Hub</strong>. All rights reserved.</div><div>Marvel, MCU and related marks are trademarks of their respective owners. Not affiliated with or endorsed by Marvel Studios or Disney.</div></div></footer>
 <script>
@@ -102,5 +77,4 @@ document.getElementById("app").innerHTML='<section class="hero"><div class="back
 }
 fetch("./movies.json").then(r=>{if(!r.ok)throw Error("Catalog unavailable");return r.json();}).then(data=>{const movie=data.find(m=>m.id===id);if(!movie){document.getElementById("app").innerHTML='<div style="padding:80px 20px;text-align:center"><h2>Movie not found</h2><a class="back" href="./index.html">Return to catalog</a></div>';return;}render(movie);}).catch(()=>{document.getElementById("app").textContent="Could not load movie details. Please return to the catalog and try again.";});
 </script>
-<script>const themeToggle=document.getElementById("themeToggle");function applyTheme(theme){document.documentElement.dataset.theme=theme;try{localStorage.setItem("mcu-hub-theme",theme)}catch(e){}if(themeToggle){var light=theme==="light";themeToggle.textContent=light?"☾":"☀";themeToggle.setAttribute("aria-label",light?"Switch to dark mode":"Switch to light mode");themeToggle.title=light?"Switch to dark mode":"Switch to light mode"}}applyTheme(document.documentElement.dataset.theme||"dark");themeToggle.addEventListener("click",()=>applyTheme(document.documentElement.dataset.theme==="light"?"dark":"light"));</script>
 </body></html>
