@@ -74,7 +74,10 @@
     "country": "United States",
     "originalLanguage": "English",
     "boxOffice": "Approximately US$585.8 million worldwide",
-    "score": 7.9
+    "score": 7.9,
+    "characters": [
+      "iron-man"
+    ]
   },
   {
     "id": "the-incredible-hulk-2008",
@@ -150,7 +153,10 @@
     "country": "United States",
     "originalLanguage": "English",
     "boxOffice": "Approximately US$265.6 million worldwide",
-    "score": 6.6
+    "score": 6.6,
+    "characters": [
+      "hulk"
+    ]
   },
   {
     "id": "iron-man-2-2010",
@@ -225,7 +231,10 @@
     "country": "United States",
     "originalLanguage": "English",
     "boxOffice": "Approximately US$623.9 million worldwide",
-    "score": 6.9
+    "score": 6.9,
+    "characters": [
+      "iron-man"
+    ]
   },
   {
     "id": "thor-2011",
@@ -309,7 +318,10 @@
     "country": "United States",
     "originalLanguage": "English",
     "boxOffice": "Approximately US$449.3 million worldwide",
-    "score": 7
+    "score": 7,
+    "characters": [
+      "thor"
+    ]
   },
   {
     "id": "captain-america-first-avenger-2011",
@@ -389,7 +401,10 @@
     "country": "United States",
     "originalLanguage": "English",
     "boxOffice": "Approximately US$370.6 million worldwide",
-    "score": 6.9
+    "score": 6.9,
+    "characters": [
+      "captain-america"
+    ]
   },
   {
     "id": "the-avengers-2012",
@@ -474,7 +489,14 @@
     "country": "United States",
     "originalLanguage": "English",
     "boxOffice": "Approximately US$1.52 billion worldwide",
-    "score": 8
+    "score": 8,
+    "characters": [
+      "iron-man",
+      "thor",
+      "captain-america",
+      "hulk",
+      "avengers"
+    ]
   },
   {
     "id": "thor-love-and-thunder-2022",
@@ -576,6 +598,9 @@
     "distributor": "Walt Disney Studios Motion Pictures",
     "country": "United States",
     "originalLanguage": "English",
-    "boxOffice": "Approximately US$760.9 million worldwide"
+    "boxOffice": "Approximately US$760.9 million worldwide",
+    "characters": [
+      "thor"
+    ]
   }
 ]
