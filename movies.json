@@ -86,14 +86,91 @@
     "director": "Taika Waititi",
     "producers": "Kevin Feige, Brad Winderbaum",
     "cast": [
-      "Chris Hemsworth",
-      "Natalie Portman",
-      "Tessa Thompson",
-      "Christian Bale",
-      "Taika Waititi",
-      "Russell Crowe"
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Natalie Portman",
+        "character": "Jane Foster / Mighty Thor"
+      },
+      {
+        "name": "Christian Bale",
+        "character": "Gorr the God Butcher"
+      },
+      {
+        "name": "Tessa Thompson",
+        "character": "King Valkyrie"
+      },
+      {
+        "name": "Taika Waititi",
+        "character": "Korg"
+      },
+      {
+        "name": "Russell Crowe",
+        "character": "Zeus"
+      },
+      {
+        "name": "Jaimie Alexander",
+        "character": "Sif"
+      },
+      {
+        "name": "Chris Pratt",
+        "character": "Peter Quill / Star-Lord"
+      },
+      {
+        "name": "Dave Bautista",
+        "character": "Drax"
+      },
+      {
+        "name": "Karen Gillan",
+        "character": "Nebula"
+      },
+      {
+        "name": "Pom Klementieff",
+        "character": "Mantis"
+      },
+      {
+        "name": "Sean Gunn",
+        "character": "Kraglin"
+      },
+      {
+        "name": "Vin Diesel",
+        "character": "Groot (voice)"
+      },
+      {
+        "name": "Bradley Cooper",
+        "character": "Rocket (voice)"
+      },
+      {
+        "name": "Idris Elba",
+        "character": "Heimdall"
+      }
     ],
     "synopsis": "Thor ဟာ Avengers အဖွဲ့နဲ့အတူ ကြုံတွေ့ခဲ့ရတဲ့ အဖြစ်အပျက်တွေပြီးနောက် ကိုယ့်ကိုယ်ကို ပြန်လည်ရှာဖွေပြီး စိတ်ငြိမ်းချမ်းမှုရဖို့ ခရီးထွက်ခဲ့ပါတယ်။ ဒါပေမဲ့ နတ်ဘုရားအားလုံးကို ဖျက်ဆီးဖို့ ရည်ရွယ်ထားတဲ့ Gorr the God Butcher ပေါ်လာတဲ့အခါ Thor ဟာ Valkyrie၊ Korg တို့နဲ့အတူ ပြန်လည်တိုက်ပွဲဝင်ရပါတော့တယ်။ ထို့အပြင် Jane Foster ကလည်း Mjolnir ကို ကိုင်ဆောင်နိုင်တဲ့ Mighty Thor အဖြစ် ပြန်လည်ပေါ်ထွက်လာပြီး သူတို့အားလုံးဟာ Gorr ရဲ့ လျှို့ဝှက်ရည်ရွယ်ချက်ကို ဖော်ထုတ်ဖို့ စကြဝဠာခရီးစဉ်တစ်ခုကို စတင်ကြပါတယ်။",
-    "msg_id": null
+    "msg_id": null,
+    "writers": [
+      "Taika Waititi",
+      "Jennifer Kaytin Robinson"
+    ],
+    "executiveProducers": [
+      "Louis D’Esposito",
+      "Victoria Alonso",
+      "Brian Chapek",
+      "Todd Hallowell"
+    ],
+    "cinematography": "Barry Idoine",
+    "editors": [
+      "Matthew Schmidt",
+      "Tim Roche",
+      "Jennifer Vecchiarello",
+      "Peter S. Elliot"
+    ],
+    "music": "Michael Giacchino",
+    "productionCompany": "Marvel Studios",
+    "distributor": "Walt Disney Studios Motion Pictures",
+    "country": "United States",
+    "originalLanguage": "English",
+    "boxOffice": "Approximately US$760.9 million worldwide"
   }
 ]
