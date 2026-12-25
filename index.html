@@ -25,42 +25,11 @@
 .character-card span{position:static;z-index:1;width:100%;font:800 10px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;text-align:center;letter-spacing:.35px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:640px){.character-grid{gap:9px}.character-card{flex-basis:70px;width:70px;height:82px;padding:7px 4px}.character-emblem{width:39px;height:39px;flex-basis:39px}.character-card span{font-size:9px}}
 
-:root[data-theme="light"]{--bg:#f4f5f7;--panel:#fff;--panel2:#eef0f3;--text:#17191d;--muted:#626873;--line:#00000018;--glass:#00000008}
-:root[data-theme="light"] body{background:var(--bg);color:var(--text)}
-:root[data-theme="light"] .topbar{background:#f4f5f7ed}
-:root[data-theme="light"] .brand{color:#17191d!important}
-:root[data-theme="light"] .nav{color:#4b5059}
-:root[data-theme="light"] .searchbox,:root[data-theme="light"] .search-results{background:#fff;color:#17191d;border-color:#00000020}
-:root[data-theme="light"] .search-toggle,:root[data-theme="light"] .searchbox input{color:#17191d}
-:root[data-theme="light"] .search-result{color:#17191d}
-:root[data-theme="light"] .search-result:hover,:root[data-theme="light"] .search-result.active{background:#0000000b}
-:root[data-theme="light"] .hero{background-image:linear-gradient(90deg,#f4f5f7 0%,#f4f5f7d9 35%,#f4f5f780 70%,#f4f5f720 100%),linear-gradient(0deg,#f4f5f7 0%,transparent 70%),url('https://lumiere-a.akamaihd.net/v1/images/g_movies_avengersdoomsday_final_poster_53e86aac.jpeg?region=0%2C0%2C1300%2C730')}
-:root[data-theme="light"] .hero p,:root[data-theme="light"] .detail-copy p,:root[data-theme="light"] .detail-credits{color:#535b67}
-:root[data-theme="light"] .secondary{background:#fff;color:#20242a;border-color:#00000020}
-:root[data-theme="light"] .filter-label,:root[data-theme="light"] .section-head small,:root[data-theme="light"] .character-label,:root[data-theme="light"] .page-summary{color:#737985}
-:root[data-theme="light"] .pill,:root[data-theme="light"] .character-tag{background:#fff;color:#4b5059;border-color:#00000020}
-:root[data-theme="light"] .card{background:#fff;border-color:#00000012}
-:root[data-theme="light"] .card:hover{background:#f0f2f5}
-:root[data-theme="light"] .meta{color:#2868a8}
-:root[data-theme="light"] .genres{color:#667080}
-:root[data-theme="light"] .pagination{color:#4b5059}
-:root[data-theme="light"] .footer{background:#e9ebef;color:#626873}
-:root[data-theme="light"] .footer-brand,:root[data-theme="light"] .footer-heading{color:#17191d}
-:root[data-theme="light"] .footer-desc,:root[data-theme="light"] .footer-links a{color:#626873}
-:root[data-theme="light"] .footer-bottom{border-color:#00000018}
-:root[data-theme="light"] .character-card{color:#20242a;background:linear-gradient(145deg,#fff,#e9ebef);border-color:#00000020}
-:root[data-theme="light"] .dialog{background:#fff;border-color:#00000020}
-:root[data-theme="light"] .close{background:#fff;color:#20242a;border-color:#00000025}
-:root[data-theme="light"] .tag{background:#f0f1f4;color:#414751}
-:root[data-theme="light"] .detail-credits strong{color:#20242a}
-.theme-toggle{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border:1px solid #ffffff25;border-radius:10px;background:#ffffff10;color:#f5f5f5;font-size:17px;line-height:1}
-:root[data-theme="light"] .theme-toggle{color:#20242a;background:#fff;border-color:#00000022}
 
 </style>
 </head>
 <body>
-<script>(function(){try{var t=localStorage.getItem("mcu-hub-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<header class="topbar"><a class="brand" href="#" aria-label="MCU Hub home" style="text-decoration:none;color:white">MCU <b>Hub</b></a><nav class="nav"><a href="#catalog">Movies</a></nav><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">☀</button><div class="search-wrap" id="searchWrap"><div class="searchbox"><button class="search-toggle" id="searchToggle" type="button" aria-label="Open movie search">⌕</button><input id="search" type="search" placeholder="Search MCU titles..." autocomplete="off" aria-label="Search MCU movies" aria-autocomplete="list" aria-controls="searchResults" aria-expanded="false"></div><div class="search-results" id="searchResults" role="listbox" aria-label="Movie search results"></div></div></header>
+<header class="topbar"><a class="brand" href="#" aria-label="MCU Hub home" style="text-decoration:none;color:white">MCU <b>Hub</b></a><nav class="nav"><a href="#catalog">Movies</a></nav><div class="search-wrap" id="searchWrap"><div class="searchbox"><button class="search-toggle" id="searchToggle" type="button" aria-label="Open movie search">⌕</button><input id="search" type="search" placeholder="Search MCU titles..." autocomplete="off" aria-label="Search MCU movies" aria-autocomplete="list" aria-controls="searchResults" aria-expanded="false"></div><div class="search-results" id="searchResults" role="listbox" aria-label="Movie search results"></div></div></header>
 <section class="hero"><div class="hero-inner"><div class="eyebrow">The Marvel Cinematic Universe</div><h1>ONE UNIVERSE.<br><span>ENDLESS STORIES.</span></h1><p>Explore the MCU movie timeline, browse by phase and saga, and discover details for every chapter of the universe.</p><div class="hero-actions"><button class="primary" onclick="document.querySelector('#catalog').scrollIntoView({behavior:'smooth'})">Explore Catalog</button><button class="secondary" onclick="setSaga('All')">View All Movies</button></div></div></section>
 <section class="character-area" aria-label="Browse by character"><div class="character-label">BROWSE BY CHARACTER</div><div class="character-tags" id="characterTags"></div><div class="character-grid" id="characterGrid"></div></section>
 <main class="content" id="catalog"><div class="section-head"><h2>MCU MOVIE COLLECTION</h2><small id="count">Loading catalog…</small></div><div class="movie-grid" id="grid"><div class="empty">Loading movies…</div></div><div class="pagination" id="pagination"></div><div class="page-summary" id="pageSummary"></div></main>
@@ -159,5 +128,4 @@ document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="
 document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("modal").classList.remove("open");});
 fetch("./movies.json").then(r=>{if(!r.ok)throw Error("Could not load movies.json");return r.json();}).then(data=>{movies=Array.isArray(data)?data:[];renderCharacters();render();}).catch(err=>{grid.innerHTML='<div class="empty">Catalog could not be loaded. Check that movies.json is in the repository root.</div>';document.getElementById("count").textContent="ERROR";console.error(err);});
 </script>
-<script>const themeToggle=document.getElementById("themeToggle");function applyTheme(theme){document.documentElement.dataset.theme=theme;try{localStorage.setItem("mcu-hub-theme",theme)}catch(e){}if(themeToggle){var light=theme==="light";themeToggle.textContent=light?"☾":"☀";themeToggle.setAttribute("aria-label",light?"Switch to dark mode":"Switch to light mode");themeToggle.title=light?"Switch to dark mode":"Switch to light mode"}}applyTheme(document.documentElement.dataset.theme||"dark");themeToggle.addEventListener("click",()=>applyTheme(document.documentElement.dataset.theme==="light"?"dark":"light"));</script>
 </body></html>
