@@ -5,7 +5,7 @@
     "year": 1978,
     "quality": "Marvel Legacy",
     "saga": "Marvel TV Film",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/ab/Doctor_Strange_film.jpg",
     "synopsis": "Dr. Strange သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "Universal Television",
@@ -31,7 +31,8 @@
     "duration": "1h 33m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Dr._Strange_(1978_film)"
   },
   {
     "id": "spider-man-strikes-back-1978",
@@ -39,7 +40,7 @@
     "year": 1978,
     "quality": "Marvel Legacy",
     "saga": "Spider-Man TV Film",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/49/Poster_of_Spider-Man_Strikes_Back.jpg",
     "synopsis": "Spider-Man Strikes Back သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "CBS",
@@ -65,7 +66,8 @@
     "duration": "1h 30m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Spider-Man_Strikes_Back"
   },
   {
     "id": "captain-america-tv-film-1979",
@@ -73,7 +75,7 @@
     "year": 1979,
     "quality": "Marvel Legacy",
     "saga": "Marvel TV Film",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d7/Captain_America_1979_TV_Movie.jpg",
     "synopsis": "Captain America သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "Universal Television",
@@ -99,7 +101,8 @@
     "duration": "1h 37m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
   },
   {
     "id": "captain-america-death-too-soon-1979",
@@ -107,7 +110,7 @@
     "year": 1979,
     "quality": "Marvel Legacy",
     "saga": "Marvel TV Film",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Captain_America_Death_Too_Soon.jpg",
     "synopsis": "Captain America II: Death Too Soon သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "Universal Television",
@@ -133,7 +136,8 @@
     "duration": "1h 37m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
   },
   {
     "id": "dracula-sovereign-of-the-damned-1980",
@@ -172,7 +176,7 @@
     "year": 1981,
     "quality": "Marvel Legacy",
     "saga": "Spider-Man TV Film",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/17/Poster_of_Spider-Man-_The_Dragon%27s_Challenge.jpeg",
     "synopsis": "Spider-Man: The Dragon's Challenge သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "CBS",
@@ -198,7 +202,8 @@
     "duration": "1h 30m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Spider-Man:_The_Dragon's_Challenge"
   },
   {
     "id": "kyofu-frankenstein-1981",
@@ -237,7 +242,7 @@
     "year": 1986,
     "quality": "Marvel Legacy",
     "saga": "Howard the Duck Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7f/Howard_the_Duck_%281986%29.jpg",
     "synopsis": "Howard ဟာ ကမ္ဘာမြေပေါ်ကို မတော်တဆ ရောက်ရှိလာပြီး လူသားမိတ်ဆွေတစ်ဦးနဲ့အတူ အန္တရာယ်တစ်ခုကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Lucasfilm",
@@ -263,7 +268,8 @@
     "duration": "1h 50m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Howard_the_Duck_(film)"
   },
   {
     "id": "generation-x-1996",
@@ -271,7 +277,7 @@
     "year": 1996,
     "quality": "Marvel Legacy",
     "saga": "Marvel TV Film",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a7/GenerationX-poster.jpg",
     "synopsis": "Generation X သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -297,7 +303,8 @@
     "duration": "1h 27m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Generation_X_(film)"
   },
   {
     "id": "blade-1998",
@@ -339,7 +346,7 @@
     "year": 1998,
     "quality": "Marvel Legacy",
     "saga": "Marvel TV Film",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c6/280px-Nick-fury-agent-of-shield-movie-poster-486x700.jpg",
     "synopsis": "Nick Fury: Agent of S.H.I.E.L.D. သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -365,7 +372,8 @@
     "duration": "1h 33m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Nick_Fury:_Agent_of_S.H.I.E.L.D._(film)"
   },
   {
     "id": "x-men-2000",
@@ -373,7 +381,7 @@
     "year": 2000,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/X-MenfilmPoster.jpg",
     "synopsis": "စွမ်းအားထူးခြားသူ Mutants တွေဟာ လူ့အဖွဲ့အစည်းရဲ့ ကြောက်ရွံ့မှုနဲ့ ပဋိပက္ခတွေကြားမှာ မိမိတို့ရဲ့နေရာကို ရှာဖွေကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -399,7 +407,8 @@
     "duration": "1h 44m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/X-Men_(film)"
   },
   {
     "id": "blade-ii-2002",
@@ -475,7 +484,7 @@
     "year": 2003,
     "quality": "Marvel Legacy",
     "saga": "Fox Daredevil Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/04/Daredevil_poster.JPG",
     "synopsis": "မျက်စိမမြင်ပေမဲ့ အခြားအာရုံခံနိုင်စွမ်းတွေ ထူးခြားတဲ့ Matt Murdock ဟာ ညဘက်မှာ Daredevil အဖြစ် တရားမျှတမှုအတွက် ရပ်တည်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -501,7 +510,8 @@
     "duration": "1h 43m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Daredevil_(film)"
   },
   {
     "id": "hulk-2003",
@@ -509,7 +519,7 @@
     "year": 2003,
     "quality": "Marvel Legacy",
     "saga": "Ang Lee Hulk Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/59/Hulk_movie.jpg",
     "synopsis": "Bruce Banner ဟာ စမ်းသပ်မှုတစ်ခုရဲ့ အကျိုးဆက်ကြောင့် အင်အားကြီး Hulk အဖြစ် ပြောင်းလဲနိုင်တဲ့ အခြေအနေကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Universal Pictures",
@@ -535,7 +545,8 @@
     "duration": "2h 18m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Hulk_(film)"
   },
   {
     "id": "x2-2003",
@@ -543,7 +554,7 @@
     "year": 2003,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/3e/X2_poster.jpg",
     "synopsis": "Mutants တွေကို ပစ်မှတ်ထားတဲ့ အန္တရာယ်ကြီးတစ်ခုကြောင့် X-Men အဖွဲ့ဟာ မမျှော်လင့်ထားတဲ့ မဟာမိတ်တွေနဲ့ ပူးပေါင်းရပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -569,7 +580,8 @@
     "duration": "2h 14m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/X2_(film)"
   },
   {
     "id": "blade-trinity-2004",
@@ -577,7 +589,7 @@
     "year": 2004,
     "quality": "Marvel Legacy",
     "saga": "Blade Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/86/Blade_Trinity_poster.JPG",
     "synopsis": "Blade ဟာ လူသားတွေနဲ့ သွေးစုပ်ဖုတ်ကောင်တွေကြား ပဋိပက္ခကို အဆုံးသတ်နိုင်ဖို့ မဟာမိတ်တွေနဲ့ ပူးပေါင်းရပါတယ်။",
     "msg_id": null,
     "productionCompany": "New Line Cinema",
@@ -603,7 +615,8 @@
     "duration": "1h 53m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Blade:_Trinity"
   },
   {
     "id": "spider-man-2-2004",
@@ -611,7 +624,7 @@
     "year": 2004,
     "quality": "Marvel Legacy",
     "saga": "Raimi Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4e/Spider-Man_2_USA_poster.jpg",
     "synopsis": "Peter Parker ဟာ ကိုယ်ပိုင်ဘဝနဲ့ Spider-Man တာဝန်ကြား မျှတအောင် ကြိုးစားရင်း Doctor Octopus ကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -637,7 +650,8 @@
     "duration": "2h 07m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Spider-Man_2"
   },
   {
     "id": "the-punisher-2004",
@@ -645,7 +659,7 @@
     "year": 2004,
     "quality": "Marvel Legacy",
     "saga": "Punisher Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d9/Punisher_ver2.jpg",
     "synopsis": "Frank Castle ဟာ မိသားစုဆုံးရှုံးမှုနောက်ပိုင်း အတိတ်နဲ့ ဆက်စပ်တဲ့ ရာဇဝတ်ကွန်ရက်ကို ရင်ဆိုင်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "Lionsgate",
@@ -671,7 +685,8 @@
     "duration": "2h 04m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/The_Punisher_(2004_film)"
   },
   {
     "id": "elektra-2005",
@@ -679,7 +694,7 @@
     "year": 2005,
     "quality": "Marvel Legacy",
     "saga": "Fox Daredevil Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/21/Elektra_teaser.jpg",
     "synopsis": "Elektra ဟာ မစ်ရှင်အသစ်တစ်ခုအတွင်း မိမိရဲ့အတိတ်နဲ့ ဆက်စပ်နေတဲ့ ရွေးချယ်မှုတွေကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -705,7 +720,8 @@
     "duration": "1h 37m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Elektra_(2005_film)"
   },
   {
     "id": "fantastic-four-2005",
@@ -713,7 +729,7 @@
     "year": 2005,
     "quality": "Marvel Legacy",
     "saga": "Fox Fantastic Four Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4a/Fantastic_Four_poster.jpg",
     "synopsis": "အာကာသမစ်ရှင်တစ်ခုအပြီး စွမ်းအားရရှိလာတဲ့ လူလေးဦးဟာ Fantastic Four အဖွဲ့အဖြစ် ကမ္ဘာကို ကာကွယ်ကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -739,7 +755,8 @@
     "duration": "1h 46m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)"
   },
   {
     "id": "man-thing-2005",
@@ -747,7 +764,7 @@
     "year": 2005,
     "quality": "Marvel Legacy",
     "saga": "Marvel TV Film",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/dd/ManThingDVDCover.jpg",
     "synopsis": "Man-Thing သည် Marvel Comics ဇာတ်ကောင်များနှင့် အခြေခံဇာတ်လမ်းများကို အသုံးပြုထားသော ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "Lionsgate",
@@ -773,7 +790,8 @@
     "duration": "1h 37m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Man-Thing_(film)"
   },
   {
     "id": "ultimate-avengers-2-2006",
@@ -815,7 +833,7 @@
     "year": 2006,
     "quality": "Marvel Animation",
     "saga": "Marvel Animated Features",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/31/Ultimate_Avengers_film_teaser_poster.webp",
     "synopsis": "Captain America နဲ့ Avengers အဖွဲ့ဟာ ကမ္ဘာမြေကို ခြိမ်းခြောက်လာတဲ့ ပြင်ပအန္တရာယ်ကို တားဆီးဖို့ စုစည်းကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios / Lionsgate",
@@ -842,7 +860,8 @@
     "duration": "1h 12m",
     "country": "United States / Japan",
     "originalLanguage": "English",
-    "distributor": "Marvel Animation"
+    "distributor": "Marvel Animation",
+    "posterSource": "https://en.wikipedia.org/wiki/Ultimate_Avengers"
   },
   {
     "id": "x-men-last-stand-2006",
@@ -850,7 +869,7 @@
     "year": 2006,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/X-Men_The_Last_Stand_2006_theatrical_poster.jpg",
     "synopsis": "Mutants တွေရဲ့ စွမ်းအားကို ပြောင်းလဲပေးနိုင်တဲ့ ကုသမှုတစ်ခု ပေါ်လာရာက X-Men အဖွဲ့အတွင်း သဘောထားကွဲလွဲမှုတွေ ဖြစ်လာပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -876,7 +895,8 @@
     "duration": "1h 44m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/X-Men:_The_Last_Stand"
   },
   {
     "id": "doctor-strange-sorcerer-supreme-2007",
@@ -918,7 +938,7 @@
     "year": 2007,
     "quality": "Marvel Legacy",
     "saga": "Fox Fantastic Four Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e6/Fantastic_Four_2_Poster.jpg",
     "synopsis": "Fantastic Four အဖွဲ့ဟာ ကမ္ဘာမြေကို ခြိမ်းခြောက်လာတဲ့ Silver Surfer နဲ့ အာကာသအန္တရာယ်ကို စုံစမ်းကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -944,7 +964,8 @@
     "duration": "1h 32m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer"
   },
   {
     "id": "ghost-rider-2007",
@@ -952,7 +973,7 @@
     "year": 2007,
     "quality": "Marvel Legacy",
     "saga": "Ghost Rider Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/71/GhostRiderBigPoster.jpg",
     "synopsis": "Johnny Blaze ဟာ Ghost Rider အဖြစ် ပြောင်းလဲသွားပြီး မိမိရဲ့ကံကြမ္မာနဲ့ ဆက်စပ်နေတဲ့ အင်အားစုကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -978,7 +999,8 @@
     "duration": "1h 50m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Ghost_Rider_(2007_film)"
   },
   {
     "id": "spider-man-3-2007",
@@ -986,7 +1008,7 @@
     "year": 2007,
     "quality": "Marvel Legacy",
     "saga": "Raimi Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Spider-Man_3%2C_International_Poster.jpg",
     "synopsis": "Peter Parker ဟာ ကိုယ့်အတွင်းစိတ်နဲ့ ဆက်စပ်တဲ့ စိန်ခေါ်မှုတွေအပြင် ရန်သူအသစ်တွေကိုပါ ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -1012,7 +1034,8 @@
     "duration": "2h 19m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Spider-Man_3"
   },
   {
     "id": "invincible-iron-man-2007",
@@ -1116,7 +1139,7 @@
     "year": 2008,
     "quality": "Marvel Animation",
     "saga": "Marvel Animated Features",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/ab/Next_Avengers_film_poster.jpg",
     "synopsis": "Avengers မျိုးဆက်သစ် လူငယ်သူရဲကောင်းတွေဟာ ကမ္ဘာကြီးကို ကာကွယ်ဖို့ စုစည်းကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios / Lionsgate",
@@ -1142,7 +1165,8 @@
     "duration": "1h 18m",
     "country": "United States / Japan",
     "originalLanguage": "English",
-    "distributor": "Marvel Animation"
+    "distributor": "Marvel Animation",
+    "posterSource": "https://en.wikipedia.org/wiki/Next_Avengers:_Heroes_of_Tomorrow"
   },
   {
     "id": "punisher-war-zone-2008",
@@ -1150,7 +1174,7 @@
     "year": 2008,
     "quality": "Marvel Legacy",
     "saga": "Punisher Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cf/Punisherwarzoneteaser.jpg",
     "synopsis": "Frank Castle ဟာ မြို့တွင်းရာဇဝတ်မှုကွန်ရက်ကို တားဆီးဖို့ ဆက်လက်ကြိုးစားပါတယ်။",
     "msg_id": null,
     "productionCompany": "Lionsgate",
@@ -1176,7 +1200,8 @@
     "duration": "1h 43m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Punisher:_War_Zone"
   },
   {
     "id": "the-incredible-hulk-2008",
@@ -1280,7 +1305,7 @@
     "year": 2009,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/08/X-Men_Origins_Wolverine_theatrical_poster.jpg",
     "synopsis": "Wolverine ရဲ့ အတိတ်နဲ့ သူ့ရဲ့စွမ်းအားတွေ ဘယ်လိုဖြစ်ပေါ်လာခဲ့သလဲဆိုတာကို ဖော်ပြထားပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -1306,7 +1331,8 @@
     "duration": "1h 47m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/X-Men_Origins:_Wolverine"
   },
   {
     "id": "iron-man-2-2010",
@@ -1564,7 +1590,7 @@
     "year": 2011,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/55/X-MenFirstClassMoviePoster.jpg",
     "synopsis": "Charles Xavier နဲ့ Erik Lehnsherr တို့ဟာ Mutants တွေရဲ့ အနာဂတ်အတွက် မတူညီတဲ့ လမ်းကြောင်းတွေကို ရွေးချယ်လာကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -1590,7 +1616,8 @@
     "duration": "2h 12m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/X-Men:_First_Class"
   },
   {
     "id": "ghost-rider-spirit-of-vengeance-2012",
@@ -1598,7 +1625,7 @@
     "year": 2012,
     "quality": "Marvel Legacy",
     "saga": "Ghost Rider Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2f/Ghost_Rider_2_Poster.jpg",
     "synopsis": "Johnny Blaze ဟာ Ghost Rider စွမ်းအားကို ထိန်းချုပ်ဖို့ ကြိုးစားရင်း အန္တရာယ်ကြီးတဲ့ မစ်ရှင်တစ်ခုကို လက်ခံရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -1625,7 +1652,8 @@
     "duration": "1h 36m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Ghost_Rider:_Spirit_of_Vengeance"
   },
   {
     "id": "the-amazing-spider-man-2012",
@@ -1633,7 +1661,7 @@
     "year": 2012,
     "quality": "Marvel Legacy",
     "saga": "Amazing Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e0/The_Amazing_Spider-Man_%28film%29_poster.jpg",
     "synopsis": "Peter Parker ဟာ မိဘတွေရဲ့ လျှို့ဝှက်ချက်တွေကို ရှာဖွေရင်း Spider-Man အဖြစ် မိမိတာဝန်ကို နားလည်လာပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -1659,7 +1687,8 @@
     "duration": "2h 16m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)"
   },
   {
     "id": "the-avengers-2012",
@@ -1811,7 +1840,7 @@
     "year": 2013,
     "quality": "Marvel Animation",
     "saga": "Marvel Anime",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1a/Iron_Man_Rise_of_Technovore_cover.jpg",
     "synopsis": "Iron Man ဟာ နည်းပညာအသစ်တစ်ခုနဲ့ ဆက်စပ်နေတဲ့ ခြိမ်းခြောက်မှုကို စုံစမ်းပါတယ်။",
     "msg_id": null,
     "productionCompany": "Madhouse",
@@ -1837,7 +1866,8 @@
     "duration": "1h 28m",
     "country": "United States / Japan",
     "originalLanguage": "English",
-    "distributor": "Marvel Animation"
+    "distributor": "Marvel Animation",
+    "posterSource": "https://en.wikipedia.org/wiki/Iron_Man:_Rise_of_Technovore"
   },
   {
     "id": "the-wolverine-2013",
@@ -1845,7 +1875,7 @@
     "year": 2013,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/74/The_Wolverine_posterUS.jpg",
     "synopsis": "Wolverine ဟာ ဂျပန်နိုင်ငံမှာ မိမိရဲ့အတိတ်နဲ့ ဆက်စပ်နေတဲ့ စမ်းသပ်မှုတစ်ခုကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -1871,7 +1901,8 @@
     "duration": "2h 06m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/The_Wolverine_(film)"
   },
   {
     "id": "thor-the-dark-world-2013",
@@ -1881,7 +1912,7 @@
     "saga": "Infinity Saga",
     "quality": "MCU",
     "duration": "1h 52m",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7f/Thor_The_Dark_World_poster.jpg",
     "synopsis": "Thor ဟာ Asgard နဲ့ ကမ္ဘာမြေကို ခြိမ်းခြောက်လာတဲ့ Malekith နှင့် Dark Elves တို့ကို တားဆီးဖို့ Jane Foster နဲ့အတူ မမျှော်လင့်ထားတဲ့ မဟာမိတ်တစ်ဦးကိုပါ ပူးပေါင်းရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "releaseDate": "November 8, 2013",
@@ -1918,7 +1949,8 @@
     "originalLanguage": "English",
     "characters": [
       "thor"
-    ]
+    ],
+    "posterSource": "https://en.wikipedia.org/wiki/Thor:_The_Dark_World"
   },
   {
     "id": "avengers-confidential-2014",
@@ -1926,7 +1958,7 @@
     "year": 2014,
     "quality": "Marvel Animation",
     "saga": "Marvel Anime",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/11/Avg_confid_bwandpunish.jpg",
     "synopsis": "Black Widow နဲ့ Punisher တို့ဟာ လျှို့ဝှက်မစ်ရှင်တစ်ခုမှာ ပူးပေါင်းရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Madhouse",
@@ -1952,7 +1984,8 @@
     "duration": "1h 23m",
     "country": "United States / Japan",
     "originalLanguage": "English",
-    "distributor": "Marvel Animation"
+    "distributor": "Marvel Animation",
+    "posterSource": "https://en.wikipedia.org/wiki/Avengers_Confidential:_Black_Widow_&_Punisher"
   },
   {
     "id": "big-hero-6-2014",
@@ -1960,7 +1993,7 @@
     "year": 2014,
     "quality": "Marvel Legacy",
     "saga": "Big Hero 6 Animated Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4b/Big_Hero_6_%28film%29_poster.jpg",
     "synopsis": "Hiro နဲ့ သူ့ရဲ့စက်ရုပ် Baymax တို့ဟာ မိတ်ဆွေတွေနဲ့အတူ San Fransokyo မြို့ကို ကာကွယ်ဖို့ အဖွဲ့ဖွဲ့ကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "Walt Disney Animation Studios",
@@ -1987,7 +2020,8 @@
     "duration": "1h 42m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Big_Hero_6_(film)"
   },
   {
     "id": "captain-america-winter-soldier-2014",
@@ -2118,7 +2152,7 @@
     "year": 2014,
     "quality": "Marvel Legacy",
     "saga": "Amazing Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/24/The_Amazing_Spider-Man_2_poster.jpg",
     "synopsis": "Peter Parker ဟာ Electro အပါအဝင် ရန်သူအသစ်တွေကို ရင်ဆိုင်ရင်း သူ့ရဲ့ကိုယ်ပိုင်ဘဝကိုလည်း ထိန်းသိမ်းဖို့ ကြိုးစားပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -2144,7 +2178,8 @@
     "duration": "2h 22m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2"
   },
   {
     "id": "x-men-days-of-future-past-2014",
@@ -2152,7 +2187,7 @@
     "year": 2014,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0c/X-Men_Days_of_Future_Past_poster.jpg",
     "synopsis": "အနာဂတ်ကို ပြောင်းလဲနိုင်ဖို့ X-Men အဖွဲ့ဟာ အတိတ်နဲ့ အနာဂတ်ကို ဆက်စပ်တဲ့ မစ်ရှင်တစ်ခုကို လုပ်ဆောင်ကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -2178,7 +2213,8 @@
     "duration": "2h 12m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/X-Men:_Days_of_Future_Past"
   },
   {
     "id": "ant-man-2015",
@@ -2188,7 +2224,7 @@
     "saga": "Infinity Saga",
     "quality": "MCU",
     "duration": "1h 57m",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/12/Ant-Man_%28film%29_poster.jpg",
     "synopsis": "အကျဉ်းထောင်က လွတ်မြောက်လာတဲ့ Scott Lang ဟာ Hank Pym ရဲ့ အကူအညီနဲ့ အရွယ်အစားပြောင်းလဲနိုင်တဲ့ Ant-Man ဝတ်စုံကို ဝတ်ဆင်ပြီး အရေးကြီးတဲ့ နည်းပညာတစ်ခုကို ကာကွယ်ဖို့ ကြိုးစားရပါတယ်။",
     "msg_id": null,
     "releaseDate": "July 17, 2015",
@@ -2224,7 +2260,8 @@
     "distributor": "Walt Disney Studios Motion Pictures",
     "country": "United States",
     "originalLanguage": "English",
-    "characters": []
+    "characters": [],
+    "posterSource": "https://en.wikipedia.org/wiki/Ant-Man_(film)"
   },
   {
     "id": "avengers-age-of-ultron-2015",
@@ -2475,7 +2512,7 @@
     "year": 2016,
     "quality": "Marvel Animation",
     "saga": "Animated Feature",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6d/Title_card_for_the_animated_movie.png",
     "synopsis": "Hulk ဟာ အိပ်မက်ကမ္ဘာနဲ့ ဆက်စပ်နေတဲ့ သတ္တဝါအန္တရာယ်ကို တားဆီးဖို့ ကြိုးစားပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Animation",
@@ -2498,7 +2535,8 @@
     "duration": "1h 15m",
     "country": "United States / Japan",
     "originalLanguage": "English",
-    "distributor": "Marvel Animation"
+    "distributor": "Marvel Animation",
+    "posterSource": "https://en.wikipedia.org/wiki/Hulk:_Where_Monsters_Dwell"
   },
   {
     "id": "x-men-apocalypse-2016",
@@ -2506,7 +2544,7 @@
     "year": 2016,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/04/X-Men_-_Apocalypse.jpg",
     "synopsis": "ရှေးဟောင်း Mutant တစ်ဦး ပြန်လည်နိုးထလာတဲ့အခါ X-Men အဖွဲ့ဟာ ကမ္ဘာ့အနာဂတ်ကို ကာကွယ်ဖို့ စုစည်းကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -2532,7 +2570,8 @@
     "duration": "2h 24m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/X-Men:_Apocalypse"
   },
   {
     "id": "guardians-of-the-galaxy-vol-2-2017",
@@ -2583,7 +2622,7 @@
     "year": 2017,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/37/Logan_2017_poster.jpg",
     "synopsis": "အနာဂတ်ကာလတစ်ခုမှာ အားနည်းလာတဲ့ Logan ဟာ မိန်းကလေးငယ်တစ်ဦးကို ကာကွယ်ပေးရင်း နောက်ဆုံးခရီးတစ်ခုကို စတင်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -2609,7 +2648,8 @@
     "duration": "2h 17m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Logan_(film)"
   },
   {
     "id": "spider-man-homecoming-2017",
@@ -2671,7 +2711,7 @@
     "saga": "Infinity Saga",
     "quality": "MCU",
     "duration": "2h 10m",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7d/Thor_Ragnarok_poster.jpg",
     "synopsis": "Thor ဟာ အဝေးကမ္ဘာတစ်ခုမှာ ပိတ်မိနေစဉ် Asgard ကို Hela က သိမ်းပိုက်ဖို့ ကြိုးစားနေကြောင်း သိရှိလာပါတယ်။ သူဟာ Hulk နဲ့ မဟာမိတ်အသစ်တွေကို စုစည်းပြီး Ragnarok ကို တားဆီးဖို့ ပြန်လည်တိုက်ပွဲဝင်ရပါတယ်။",
     "msg_id": null,
     "releaseDate": "November 3, 2017",
@@ -2710,7 +2750,8 @@
       "thor",
       "hulk",
       "avengers"
-    ]
+    ],
+    "posterSource": "https://en.wikipedia.org/wiki/Thor:_Ragnarok"
   },
   {
     "id": "ant-man-and-the-wasp-2018",
@@ -2862,7 +2903,7 @@
     "year": 2018,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cf/Deadpool_2_poster.jpg",
     "synopsis": "Deadpool ဟာ အဖွဲ့အသစ်တစ်ခု ဖွဲ့စည်းပြီး လူငယ် Mutant တစ်ဦးရဲ့ အနာဂတ်ကို ကာကွယ်ဖို့ ကြိုးစားပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -2888,7 +2929,8 @@
         "name": "Julian Dennison"
       }
     ],
-    "duration": "1h 59m"
+    "duration": "1h 59m",
+    "posterSource": "https://en.wikipedia.org/wiki/Deadpool_2"
   },
   {
     "id": "marvel-rising-secret-warriors-2018",
@@ -2896,7 +2938,7 @@
     "year": 2018,
     "quality": "Marvel Animation",
     "saga": "Marvel Rising",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6d/Marvel_Rising_Secret_Warriors.jpg",
     "synopsis": "စွမ်းအားရှိတဲ့ လူငယ်သူရဲကောင်းတွေဟာ Secret Warriors အဖွဲ့အဖြစ် စုစည်းလာကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Animation",
@@ -2922,7 +2964,8 @@
     "duration": "1h 20m",
     "country": "United States / Japan",
     "originalLanguage": "English",
-    "distributor": "Marvel Animation"
+    "distributor": "Marvel Animation",
+    "posterSource": "https://en.wikipedia.org/wiki/Marvel_Rising:_Secret_Warriors"
   },
   {
     "id": "spider-man-into-the-spider-verse-2018",
@@ -2930,7 +2973,7 @@
     "year": 2018,
     "quality": "Marvel Animation",
     "saga": "Spider-Verse Animation",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png",
     "synopsis": "Miles Morales ဟာ Spider-Man ဖြစ်လာပြီး မတူညီတဲ့ ကမ္ဘာတွေက Spider-heroes တွေနဲ့ တွေ့ဆုံရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Sony Pictures Animation",
@@ -2958,7 +3001,8 @@
     "duration": "1h 57m",
     "country": "United States / Japan",
     "originalLanguage": "English",
-    "distributor": "Marvel Animation"
+    "distributor": "Marvel Animation",
+    "posterSource": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse"
   },
   {
     "id": "venom-2018",
@@ -2966,7 +3010,7 @@
     "year": 2018,
     "quality": "Marvel Legacy",
     "saga": "Sony Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/10/Venom_%282018_film%29_poster.png",
     "synopsis": "သတင်းထောက် Eddie Brock ဟာ Symbiote တစ်ခုနဲ့ ပေါင်းစည်းသွားပြီး Venom ဖြစ်လာပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -2992,7 +3036,8 @@
     "duration": "1h 52m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Venom_(2018_film)"
   },
   {
     "id": "avengers-endgame-2019",
@@ -3097,7 +3142,7 @@
     "year": 2019,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9e/Dark_Phoenix_%28film%29.png",
     "synopsis": "Jean Grey ရဲ့ စွမ်းအားတွေ ထိန်းချုပ်ရခက်လာတဲ့အခါ X-Men အဖွဲ့ဟာ အခက်အခဲကြီးတစ်ခုကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Fox",
@@ -3123,7 +3168,8 @@
     "duration": "1h 54m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Dark_Phoenix_(film)"
   },
   {
     "id": "spider-man-far-from-home-2019",
@@ -3179,7 +3225,7 @@
     "year": 2020,
     "quality": "Marvel Legacy",
     "saga": "Fox X-Men Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1a/TheNewMutantsPoster.jpeg",
     "synopsis": "စွမ်းအားအသစ်တွေ ပေါ်ထွက်လာတဲ့ လူငယ် Mutants တွေဟာ လျှို့ဝှက်အဆောက်အအုံတစ်ခုအတွင်း မိမိတို့ရဲ့အခြေအနေကို နားလည်ဖို့ ကြိုးစားကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "20th Century Studios",
@@ -3205,7 +3251,8 @@
     "duration": "1h 34m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/The_New_Mutants_(film)"
   },
   {
     "id": "black-widow-2021",
@@ -3398,7 +3445,7 @@
     "year": 2021,
     "quality": "Marvel Legacy",
     "saga": "Sony Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a7/Venom_Let_There_Be_Carnage_poster.jpg",
     "synopsis": "Eddie Brock နဲ့ Venom တို့ဟာ အန္တရာယ်ကြီးတဲ့ Symbiote အသစ် Carnage ကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -3424,7 +3471,8 @@
     "duration": "1h 37m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Venom:_Let_There_Be_Carnage"
   },
   {
     "id": "black-panther-wakanda-forever-2022",
@@ -3520,7 +3568,7 @@
     "year": 2022,
     "quality": "Marvel Legacy",
     "saga": "Sony Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2f/Morbius_%28film%29_poster.jpg",
     "synopsis": "ရှားပါးရောဂါကို ကုသဖို့ ကြိုးစားတဲ့ သိပ္ပံပညာရှင် Michael Morbius ဟာ မမျှော်လင့်ထားတဲ့ အပြောင်းအလဲတစ်ခုကို ကြုံတွေ့ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -3546,7 +3594,8 @@
     "duration": "1h 44m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Morbius_(film)"
   },
   {
     "id": "thor-love-and-thunder-2022",
@@ -3746,7 +3795,7 @@
     "year": 2023,
     "quality": "Marvel Animation",
     "saga": "Spider-Verse Animation",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg",
     "synopsis": "Miles Morales ဟာ Spider-Verse အတွင်း ခရီးသွားရင်း Spider-heroes တွေရဲ့ စည်းမျဉ်းတွေနဲ့ ပဋိပက္ခဖြစ်လာပါတယ်။",
     "msg_id": null,
     "productionCompany": "Sony Pictures Animation",
@@ -3774,7 +3823,8 @@
     "duration": "2h 20m",
     "country": "United States / Japan",
     "originalLanguage": "English",
-    "distributor": "Marvel Animation"
+    "distributor": "Marvel Animation",
+    "posterSource": "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse"
   },
   {
     "id": "the-marvels-2023",
@@ -3782,7 +3832,7 @@
     "year": 2023,
     "quality": "MCU",
     "saga": "Multiverse Saga",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/The_Marvels_poster.jpg",
     "synopsis": "Captain Marvel၊ Monica Rambeau နဲ့ Ms. Marvel တို့ရဲ့ စွမ်းအားတွေ ဆက်နွယ်သွားတဲ့အခါ သူတို့သုံးဦး ပူးပေါင်းရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios",
@@ -3809,7 +3859,8 @@
     "country": "United States",
     "originalLanguage": "English",
     "distributor": "Walt Disney Studios Motion Pictures",
-    "phase": 5
+    "phase": 5,
+    "posterSource": "https://en.wikipedia.org/wiki/The_Marvels"
   },
   {
     "id": "deadpool-and-wolverine-2024",
@@ -3817,7 +3868,7 @@
     "year": 2024,
     "quality": "MCU",
     "saga": "Multiverse Saga",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4c/Deadpool_%26_Wolverine_poster.jpg",
     "synopsis": "Deadpool ဟာ မိမိကမ္ဘာရဲ့ အနာဂတ်ကို ကာကွယ်ဖို့ Wolverine ရဲ့ အကူအညီကို ရယူပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios",
@@ -3844,7 +3895,8 @@
     "country": "United States",
     "originalLanguage": "English",
     "distributor": "Walt Disney Studios Motion Pictures",
-    "phase": 5
+    "phase": 5,
+    "posterSource": "https://en.wikipedia.org/wiki/Deadpool_&_Wolverine"
   },
   {
     "id": "kraven-the-hunter-2024",
@@ -3852,7 +3904,7 @@
     "year": 2024,
     "quality": "Marvel Legacy",
     "saga": "Sony Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/ec/Kraven_the_Hunter_%28film%29_poster.jpg",
     "synopsis": "Sergei Kravinoff ဟာ မိမိရဲ့ မိသားစုနဲ့ အတိတ်ကြောင့် ဖြစ်လာတဲ့ ပဋိပက္ခတွေကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -3878,7 +3930,8 @@
     "duration": "2h 07m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Kraven_the_Hunter_(film)"
   },
   {
     "id": "madame-web-2024",
@@ -3886,7 +3939,7 @@
     "year": 2024,
     "quality": "Marvel Legacy",
     "saga": "Sony Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f0/Madame_Web_%28film%29_poster.jpg",
     "synopsis": "Cassandra Webb ဟာ မိမိရဲ့ အနာဂတ်မြင်နိုင်စွမ်းကို နားလည်လာပြီး လူငယ်သုံးဦးကို ကာကွယ်ဖို့ ကြိုးစားပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -3912,7 +3965,8 @@
     "duration": "1h 56m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Madame_Web_(film)"
   },
   {
     "id": "venom-the-last-dance-2024",
@@ -3920,7 +3974,7 @@
     "year": 2024,
     "quality": "Marvel Legacy",
     "saga": "Sony Spider-Man Universe",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a3/Venom_The_Last_Dance_Poster.jpg",
     "synopsis": "Eddie နဲ့ Venom တို့ဟာ နှစ်ဖက်စလုံးက လိုက်လံရှာဖွေမှုတွေကြားမှာ အရေးကြီးတဲ့ ဆုံးဖြတ်ချက်တစ်ခုကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Columbia Pictures",
@@ -3946,7 +4000,8 @@
     "duration": "1h 49m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "posterSource": "https://en.wikipedia.org/wiki/Venom:_The_Last_Dance"
   },
   {
     "id": "captain-america-brave-new-world-2025",
@@ -3954,7 +4009,7 @@
     "year": 2025,
     "quality": "MCU",
     "saga": "Multiverse Saga",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a4/Captain_America_Brave_New_World_poster.jpg",
     "synopsis": "Sam Wilson ဟာ Captain America အဖြစ် နိုင်ငံတကာအဆင့် အဖြစ်အပျက်တစ်ခုအတွင်း ပါဝင်လာပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios",
@@ -3981,7 +4036,8 @@
     "country": "United States",
     "originalLanguage": "English",
     "distributor": "Walt Disney Studios Motion Pictures",
-    "phase": 5
+    "phase": 5,
+    "posterSource": "https://en.wikipedia.org/wiki/Captain_America:_Brave_New_World"
   },
   {
     "id": "fantastic-four-first-steps-2025",
@@ -3989,7 +4045,7 @@
     "year": 2025,
     "quality": "MCU",
     "saga": "Multiverse Saga",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/The_Fantastic_Four_First_Steps_poster.jpg",
     "synopsis": "Fantastic Four အဖွဲ့ဟာ retro-futuristic ကမ္ဘာတစ်ခုမှာ Galactus ရဲ့ ခြိမ်းခြောက်မှုကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios",
@@ -4016,7 +4072,8 @@
     "country": "United States",
     "originalLanguage": "English",
     "distributor": "Walt Disney Studios Motion Pictures",
-    "phase": 6
+    "phase": 6,
+    "posterSource": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
   },
   {
     "id": "thunderbolts-2025",
@@ -4024,7 +4081,7 @@
     "year": 2025,
     "quality": "MCU",
     "saga": "Multiverse Saga",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/90/Thunderbolts%2A_poster.jpg",
     "synopsis": "မတူညီတဲ့ အတိတ်နဲ့ ရည်ရွယ်ချက်တွေရှိတဲ့ လူအုပ်စုတစ်စုဟာ အန္တရာယ်ရှိတဲ့ မစ်ရှင်တစ်ခုအတွက် စုစည်းလာကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios",
@@ -4051,7 +4108,8 @@
     "country": "United States",
     "originalLanguage": "English",
     "distributor": "Walt Disney Studios Motion Pictures",
-    "phase": 5
+    "phase": 5,
+    "posterSource": "https://en.wikipedia.org/wiki/Thunderbolts*"
   },
   {
     "id": "avengers-doomsday-2026",
@@ -4059,7 +4117,7 @@
     "year": 2026,
     "quality": "MCU",
     "saga": "Multiverse Saga",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg",
     "synopsis": "Avengers နဲ့ မဟာမိတ်သူရဲကောင်းတွေဟာ Doctor Doom နဲ့ ဆက်စပ်တဲ့ ကြီးမားတဲ့ ခြိမ်းခြောက်မှုကို ရင်ဆိုင်ကြပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios",
@@ -4087,7 +4145,8 @@
     "country": "United States",
     "originalLanguage": "English",
     "distributor": "Walt Disney Studios Motion Pictures",
-    "phase": 6
+    "phase": 6,
+    "posterSource": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
   },
   {
     "id": "spider-man-brand-new-day-2026",
@@ -4095,7 +4154,7 @@
     "year": 2026,
     "quality": "MCU",
     "saga": "Multiverse Saga",
-    "poster": "assets/fallback-poster.svg",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg",
     "synopsis": "Peter Parker ရဲ့ Spider-Man ခရီးစဉ်ကို ဆက်လက်ဖော်ပြမယ့် MCU ရုပ်ရှင်ဖြစ်ပါတယ်။",
     "msg_id": null,
     "productionCompany": "Marvel Studios / Columbia Pictures",
@@ -4122,6 +4181,7 @@
     "country": "United States",
     "originalLanguage": "English",
     "distributor": "Walt Disney Studios Motion Pictures",
-    "phase": 6
+    "phase": 6,
+    "posterSource": "https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day"
   }
 ]
