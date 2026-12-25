@@ -1,0 +1,74 @@
+[
+  {
+    "id": "iron-man-2008",
+    "title": "Iron Man",
+    "year": 2008,
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "126 min",
+    "poster": "./assets/fallback-poster.svg",
+    "synopsis": "Genius inventor Tony Stark faces a turning point that sets the Marvel Cinematic Universe in motion.",
+    "msg_id": null
+  },
+  {
+    "id": "the-incredible-hulk-2008",
+    "title": "The Incredible Hulk",
+    "year": 2008,
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "112 min",
+    "poster": "./assets/fallback-poster.svg",
+    "synopsis": "Scientist Bruce Banner searches for a way to control the extraordinary transformation within him.",
+    "msg_id": null
+  },
+  {
+    "id": "iron-man-2-2010",
+    "title": "Iron Man 2",
+    "year": 2010,
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "124 min",
+    "poster": "./assets/fallback-poster.svg",
+    "synopsis": "Tony Stark faces new pressures as the consequences of his technology reach further.",
+    "msg_id": null
+  },
+  {
+    "id": "thor-2011",
+    "title": "Thor",
+    "year": 2011,
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "115 min",
+    "poster": "./assets/fallback-poster.svg",
+    "synopsis": "A powerful heir is sent away from his home and must learn what it means to be worthy.",
+    "msg_id": null
+  },
+  {
+    "id": "captain-america-first-avenger-2011",
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "124 min",
+    "poster": "./assets/fallback-poster.svg",
+    "synopsis": "A determined young man becomes a symbol of courage during a world at war.",
+    "msg_id": null
+  },
+  {
+    "id": "the-avengers-2012",
+    "title": "The Avengers",
+    "year": 2012,
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "143 min",
+    "poster": "./assets/fallback-poster.svg",
+    "synopsis": "Earth's extraordinary heroes are brought together to face a global threat.",
+    "msg_id": null
+  }
+]
