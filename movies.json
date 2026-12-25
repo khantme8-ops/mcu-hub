@@ -2867,10 +2867,28 @@
     "msg_id": null,
     "productionCompany": "20th Century Fox",
     "characters": [],
-    "genre": "Action, Adventure, Superhero",
+    "genre": "Action, Comedy, Superhero",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Varies by release"
+    "distributor": "Varies by release",
+    "director": [
+      "David Leitch"
+    ],
+    "cast": [
+      {
+        "name": "Ryan Reynolds"
+      },
+      {
+        "name": "Josh Brolin"
+      },
+      {
+        "name": "Morena Baccarin"
+      },
+      {
+        "name": "Julian Dennison"
+      }
+    ],
+    "duration": "1h 59m"
   },
   {
     "id": "marvel-rising-secret-warriors-2018",
@@ -3998,7 +4016,7 @@
     "country": "United States",
     "originalLanguage": "English",
     "distributor": "Walt Disney Studios Motion Pictures",
-    "phase": 5
+    "phase": 6
   },
   {
     "id": "thunderbolts-2025",
@@ -4068,7 +4086,8 @@
     "duration": "2h 30m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Walt Disney Studios Motion Pictures"
+    "distributor": "Walt Disney Studios Motion Pictures",
+    "phase": 6
   },
   {
     "id": "spider-man-brand-new-day-2026",
@@ -4102,6 +4121,7 @@
     "duration": "2h 25m",
     "country": "United States",
     "originalLanguage": "English",
-    "distributor": "Walt Disney Studios Motion Pictures"
+    "distributor": "Walt Disney Studios Motion Pictures",
+    "phase": 6
   }
 ]
