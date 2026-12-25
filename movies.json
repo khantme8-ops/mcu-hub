@@ -7,11 +7,11 @@
     "saga": "Infinity Saga",
     "quality": "MCU",
     "duration": "126 min",
-    "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-    "synopsis": "အရှေ့အလယ်ပိုင်းဒေသမှာ ဖမ်းဆီးခံခဲ့ရတဲ့ စီးပွားရေးလုပ်ငန်းရှင်နဲ့ တီထွင်သူ Tony Stark ဟာ သံချပ်ကာဝတ်စုံတစ်ခုကို တီထွင်ပြီး လွတ်မြောက်လာခဲ့ပါတယ်။ နောက်ပိုင်းမှာ အဲဒီနည်းပညာကို အသုံးချကာ Iron Man အဖြစ် ကမ္ဘာကို ကာကွယ်ဖို့ ဆုံးဖြတ်ခဲ့ပြီး သူ့ရဲ့လုပ်ငန်းအတွင်းက အန္တရာယ်တစ်ခုကိုလည်း ရင်ဆိုင်ရပါတယ်။",
+    "poster": "https://xl.movieposterdb.com/08_03/2008/371746/xl_371746_4243f899.jpg?v=2",
+    "synopsis": "အာဖဂန်နစ္စတန်တွင် ဖမ်းဆီးခံခဲ့ရပြီးနောက် တီထွင်သူ Tony Stark ဟာ သူ့ရဲ့နည်းပညာနဲ့ ဘဝအမြင်ကို ပြောင်းလဲစေမယ့် သံချပ်ကာဝတ်စုံတစ်ခုကို ဖန်တီးခဲ့ပါတယ်။ နောက်ပိုင်းမှာတော့ သူ့ရဲ့တီထွင်မှုတွေကို မကောင်းမှုအတွက် အသုံးချမယ့်သူတွေကို တားဆီးဖို့ Iron Man အဖြစ် ရပ်တည်လာပါတယ်။",
     "msg_id": null,
     "releaseDate": "May 2, 2008",
-    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "genre": "Action, Adventure, Sci-Fi",
     "rating": "PG-13",
     "director": "Jon Favreau",
     "producers": [
@@ -29,19 +29,19 @@
       },
       {
         "name": "Jeff Bridges",
-        "character": "Obadiah Stane / Iron Monger"
+        "character": "Obadiah Stane"
       },
       {
         "name": "Gwyneth Paltrow",
         "character": "Pepper Potts"
       },
       {
-        "name": "Leslie Bibb",
-        "character": "Christine Everhart"
-      },
-      {
         "name": "Shaun Toub",
         "character": "Yinsen"
+      },
+      {
+        "name": "Leslie Bibb",
+        "character": "Christine Everhart"
       },
       {
         "name": "Faran Tahir",
@@ -49,15 +49,7 @@
       },
       {
         "name": "Clark Gregg",
-        "character": "Phil Coulson"
-      },
-      {
-        "name": "Paul Bettany",
-        "character": "J.A.R.V.I.S. (voice)"
-      },
-      {
-        "name": "Samuel L. Jackson",
-        "character": "Nick Fury (mid-credits)"
+        "character": "Agent Phil Coulson"
       }
     ],
     "writers": [
@@ -73,14 +65,16 @@
     ],
     "cinematography": "Matthew Libatique",
     "editors": [
-      "Dan Lebental"
+      "Dan Lebental",
+      "Glen Scantlebury"
     ],
     "music": "Ramin Djawadi",
     "productionCompany": "Marvel Studios",
     "distributor": "Paramount Pictures",
     "country": "United States",
     "originalLanguage": "English",
-    "boxOffice": "Approximately US$585.8 million worldwide"
+    "boxOffice": "Approximately US$585.8 million worldwide",
+    "score": 7.9
   },
   {
     "id": "the-incredible-hulk-2008",
@@ -90,11 +84,11 @@
     "saga": "Infinity Saga",
     "quality": "MCU",
     "duration": "112 min",
-    "poster": "https://image.tmdb.org/t/p/w500/gKzYx79y0AQTL4UAk1cBQJ3nvrm.jpg",
-    "synopsis": "Gamma radiation စမ်းသပ်မှုကြောင့် Hulk အဖြစ် ပြောင်းလဲနိုင်တဲ့ Bruce Banner ဟာ သူ့ကိုယ်သူ ကုသနိုင်မယ့် နည်းလမ်းကို ရှာဖွေရင်း စစ်တပ်ရဲ့ လိုက်လံဖမ်းဆီးမှုကို ရှောင်တိမ်းနေရပါတယ်။ ဒါပေမဲ့ သူ့ရဲ့စွမ်းအားကို လိုချင်နေသူတွေကြောင့် ပိုမိုကြီးမားတဲ့ အန္တရာယ်တစ်ခုနဲ့ ရင်ဆိုင်လာရပါတယ်။",
+    "poster": "https://xl.movieposterdb.com/11_01/2008/800080/xl_800080_13f3e81d.jpg?v=2",
+    "synopsis": "သိပ္ပံပညာရှင် Bruce Banner ဟာ သူ့ခန္ဓာကိုယ်အတွင်းက Hulk အဖြစ် ပြောင်းလဲမှုကို ထိန်းချုပ်နိုင်ဖို့ နည်းလမ်းရှာဖွေရင်း ပုန်းရှောင်နေထိုင်ခဲ့ပါတယ်။ ဒါပေမဲ့ သူ့ကို လိုက်လံဖမ်းဆီးနေသူတွေကြောင့် သူ့ရဲ့အတိတ်နဲ့ စမ်းသပ်မှုတွေကို ရင်ဆိုင်ရပါတော့တယ်။",
     "msg_id": null,
     "releaseDate": "June 13, 2008",
-    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "genre": "Action, Adventure, Sci-Fi",
     "rating": "PG-13",
     "director": "Louis Leterrier",
     "producers": [
@@ -113,7 +107,7 @@
       },
       {
         "name": "Tim Roth",
-        "character": "Emil Blonsky / Abomination"
+        "character": "Emil Blonsky"
       },
       {
         "name": "William Hurt",
@@ -132,8 +126,8 @@
         "character": "Major Kathleen Sparr"
       },
       {
-        "name": "Robert Downey Jr.",
-        "character": "Tony Stark"
+        "name": "Peter Mensah",
+        "character": "General Joe Greller"
       }
     ],
     "writers": [
@@ -151,14 +145,12 @@
       "Vincent Tabaillon"
     ],
     "music": "Craig Armstrong",
-    "productionCompany": [
-      "Marvel Studios",
-      "Valhalla Motion Pictures"
-    ],
+    "productionCompany": "Marvel Studios, Valhalla Motion Pictures",
     "distributor": "Universal Pictures",
     "country": "United States",
     "originalLanguage": "English",
-    "boxOffice": "Approximately US$265 million worldwide"
+    "boxOffice": "Approximately US$265.6 million worldwide",
+    "score": 6.6
   },
   {
     "id": "iron-man-2-2010",
@@ -167,12 +159,12 @@
     "phase": 1,
     "saga": "Infinity Saga",
     "quality": "MCU",
-    "duration": "125 min",
-    "poster": "https://image.tmdb.org/t/p/w500/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
-    "synopsis": "ကမ္ဘာကြီးက Tony Stark ကို Iron Man အဖြစ် သိရှိသွားပြီးနောက် သူ့ရဲ့ သံချပ်ကာနည်းပညာကို အစိုးရထံ မျှဝေပေးဖို့ ဖိအားပေးခံလာရပါတယ်။ တစ်ဖက်မှာလည်း သူ့မိသားစုနဲ့ ဆက်နွယ်နေတဲ့ အတိတ်က ရန်ငြိုးတစ်ခုက Ivan Vanko အဖြစ် ပြန်လည်ပေါ်လာပြီး Tony ကို စိန်ခေါ်လာပါတယ်။",
+    "duration": "124 min",
+    "poster": "https://xl.movieposterdb.com/10_03/2010/1228705/xl_1228705_6766e726.jpg?v=2",
+    "synopsis": "ကမ္ဘာကြီးက Tony Stark ရဲ့ Iron Man အမှန်တရားကို သိရှိသွားပြီးနောက် သူဟာ နည်းပညာရဲ့အကျိုးဆက်တွေ၊ ကျန်းမာရေးပြဿနာတွေနဲ့ ပြိုင်ဘက်အသစ်တွေကို ရင်ဆိုင်ရပါတယ်။ တစ်ချိန်တည်းမှာပဲ သူ့မိသားစုရဲ့အတိတ်နဲ့ ဆက်စပ်နေတဲ့ လျှို့ဝှက်ချက်တွေကိုလည်း ဖော်ထုတ်လာရပါတယ်။",
     "msg_id": null,
     "releaseDate": "May 7, 2010",
-    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "genre": "Action, Adventure, Sci-Fi",
     "rating": "PG-13",
     "director": "Jon Favreau",
     "producers": [
@@ -193,7 +185,7 @@
       },
       {
         "name": "Scarlett Johansson",
-        "character": "Natasha Romanoff / Black Widow"
+        "character": "Natasha Romanoff"
       },
       {
         "name": "Sam Rockwell",
@@ -209,11 +201,7 @@
       },
       {
         "name": "Clark Gregg",
-        "character": "Phil Coulson"
-      },
-      {
-        "name": "John Slattery",
-        "character": "Howard Stark"
+        "character": "Agent Phil Coulson"
       }
     ],
     "writers": [
@@ -223,7 +211,8 @@
       "Louis D’Esposito",
       "Alan Fine",
       "Stan Lee",
-      "David Maisel"
+      "David Maisel",
+      "Susan Downey"
     ],
     "cinematography": "Matthew Libatique",
     "editors": [
@@ -235,7 +224,8 @@
     "distributor": "Paramount Pictures",
     "country": "United States",
     "originalLanguage": "English",
-    "boxOffice": "Approximately US$623.9 million worldwide"
+    "boxOffice": "Approximately US$623.9 million worldwide",
+    "score": 6.9
   },
   {
     "id": "thor-2011",
@@ -245,11 +235,11 @@
     "saga": "Infinity Saga",
     "quality": "MCU",
     "duration": "114 min",
-    "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-    "synopsis": "Asgard ရဲ့ ထီးနန်းဆက်ခံမယ့်သူ Thor ဟာ သူ့ရဲ့ မာနနဲ့ အလျင်စလို ဆုံးဖြတ်ချက်တွေကြောင့် Odin ရဲ့ ပြစ်ဒဏ်ခံရပြီး ကမ္ဘာမြေပေါ်ကို နှင်ထုတ်ခံခဲ့ရပါတယ်။ စွမ်းအားတွေ ဆုံးရှုံးသွားတဲ့အခါ လူသားတွေနဲ့အတူ နေထိုင်ရင်း တာဝန်ယူမှုနဲ့ တကယ့်သူရဲကောင်းတစ်ယောက်ဖြစ်ဖို့ ဘာလိုအပ်သလဲဆိုတာ သင်ယူလာရပါတယ်။",
+    "poster": "https://xl.movieposterdb.com/11_08/2011/800369/xl_800369_3a3904f3.jpg?v=2",
+    "synopsis": "Asgard ရဲ့ မင်းသား Thor ဟာ မိမိရဲ့ မဆင်မခြင်လုပ်ရပ်တွေကြောင့် ကမ္ဘာမြေကို နှင်ထုတ်ခံခဲ့ရပါတယ်။ လူသားတွေနဲ့အတူ နေထိုင်ရင်း တာဝန်ယူမှုနဲ့ ကိုယ်ကျိုးစွန့်မှုရဲ့ အဓိပ္ပာယ်ကို သင်ယူလာပြီး Asgard ကို ခြိမ်းခြောက်လာတဲ့ အန္တရာယ်ကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
     "releaseDate": "May 6, 2011",
-    "genre": "Action, Adventure, Fantasy, Superhero",
+    "genre": "Action, Adventure, Fantasy",
     "rating": "PG-13",
     "director": "Kenneth Branagh",
     "producers": [
@@ -282,11 +272,7 @@
       },
       {
         "name": "Clark Gregg",
-        "character": "Phil Coulson"
-      },
-      {
-        "name": "Colm Feore",
-        "character": "Laufey"
+        "character": "Agent Phil Coulson"
       },
       {
         "name": "Idris Elba",
@@ -297,12 +283,8 @@
         "character": "Sif"
       },
       {
-        "name": "Rene Russo",
-        "character": "Frigga"
-      },
-      {
-        "name": "Ray Stevenson",
-        "character": "Volstagg"
+        "name": "Colm Feore",
+        "character": "Laufey"
       }
     ],
     "writers": [
@@ -313,6 +295,7 @@
     "executiveProducers": [
       "Louis D’Esposito",
       "Patricia Whitcher",
+      "Alan Fine",
       "Stan Lee",
       "David Maisel"
     ],
@@ -325,7 +308,8 @@
     "distributor": "Paramount Pictures",
     "country": "United States",
     "originalLanguage": "English",
-    "boxOffice": "Approximately US$449.3 million worldwide"
+    "boxOffice": "Approximately US$449.3 million worldwide",
+    "score": 7
   },
   {
     "id": "captain-america-first-avenger-2011",
@@ -335,11 +319,11 @@
     "saga": "Infinity Saga",
     "quality": "MCU",
     "duration": "124 min",
-    "poster": "https://image.tmdb.org/t/p/w500/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
-    "synopsis": "ဒုတိယကမ္ဘာစစ်ကာလမှာ ကိုယ်ခန္ဓာအားနည်းပေမဲ့ စိတ်ဓာတ်ခိုင်မာတဲ့ Steve Rogers ဟာ စူပါစစ်သားအစီအစဉ်မှာ ပါဝင်ခွင့်ရခဲ့ပြီး Captain America ဖြစ်လာခဲ့ပါတယ်။ သူဟာ Red Skull နဲ့ HYDRA အဖွဲ့ရဲ့ အန္တရာယ်ရှိတဲ့ အစီအစဉ်ကို တားဆီးဖို့ တိုက်ပွဲဝင်ရပါတယ်။",
+    "poster": "https://xl.movieposterdb.com/11_08/2011/458339/xl_458339_616f7d35.jpg?v=2",
+    "synopsis": "ဒုတိယကမ္ဘာစစ်ကာလမှာ Steve Rogers ဟာ စူပါစစ်သားအစီအစဉ်မှာ ပါဝင်ခွင့်ရပြီး Captain America ဖြစ်လာပါတယ်။ သူဟာ မိတ်ဆွေတွေနဲ့အတူ HYDRA အဖွဲ့ရဲ့ အန္တရာယ်ကို တားဆီးဖို့ ကြိုးပမ်းရင်း သူရဲကောင်းတစ်ဦးအဖြစ် ရပ်တည်လာပါတယ်။",
     "msg_id": null,
     "releaseDate": "July 22, 2011",
-    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "genre": "Action, Adventure, Sci-Fi",
     "rating": "PG-13",
     "director": "Joe Johnston",
     "producers": [
@@ -379,10 +363,6 @@
         "character": "Timothy 'Dum Dum' Dugan"
       },
       {
-        "name": "Derek Luke",
-        "character": "Gabe Jones"
-      },
-      {
         "name": "Stanley Tucci",
         "character": "Dr. Abraham Erskine"
       }
@@ -395,7 +375,8 @@
       "Louis D’Esposito",
       "Alan Fine",
       "Stan Lee",
-      "David Maisel"
+      "David Maisel",
+      "Patricia Whitcher"
     ],
     "cinematography": "Shelly Johnson",
     "editors": [
@@ -407,7 +388,8 @@
     "distributor": "Paramount Pictures",
     "country": "United States",
     "originalLanguage": "English",
-    "boxOffice": "Approximately US$370.6 million worldwide"
+    "boxOffice": "Approximately US$370.6 million worldwide",
+    "score": 6.9
   },
   {
     "id": "the-avengers-2012",
@@ -417,11 +399,11 @@
     "saga": "Infinity Saga",
     "quality": "MCU",
     "duration": "143 min",
-    "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-    "synopsis": "Loki ဟာ ကမ္ဘာမြေကို ခြိမ်းခြောက်လာတဲ့အခါ S.H.I.E.L.D. အဖွဲ့ရဲ့ Nick Fury က ထူးခြားတဲ့ စွမ်းအားရှိသူတွေကို စုစည်းဖို့ ဆုံးဖြတ်ခဲ့ပါတယ်။ Iron Man၊ Captain America၊ Hulk၊ Thor၊ Black Widow နဲ့ Hawkeye တို့ဟာ မတူညီတဲ့ နောက်ခံတွေကြားကနေ ပူးပေါင်းပြီး ကမ္ဘာကို ကာကွယ်ဖို့ Avengers အဖွဲ့အဖြစ် စုစည်းလာကြပါတယ်။",
+    "poster": "https://xl.movieposterdb.com/12_06/2012/848228/xl_848228_51ddb51f.jpg?v=2",
+    "synopsis": "Loki ရဲ့ ခြိမ်းခြောက်မှုကြောင့် ကမ္ဘာကြီး အန္တရာယ်ကြုံလာတဲ့အခါ Nick Fury ဟာ Iron Man၊ Captain America၊ Thor၊ Hulk၊ Black Widow နဲ့ Hawkeye တို့ကို စုစည်းပြီး Avengers အဖွဲ့ကို ဖွဲ့စည်းလိုက်ပါတယ်။ မတူညီတဲ့သူရဲကောင်းတွေဟာ အဖွဲ့တစ်ဖွဲ့အဖြစ် ပူးပေါင်းလုပ်ဆောင်နိုင်ဖို့ သင်ယူရင်း ကမ္ဘာကြီးကို ကာကွယ်ကြပါတယ်။",
     "msg_id": null,
     "releaseDate": "May 4, 2012",
-    "genre": "Action, Adventure, Sci-Fi, Superhero",
+    "genre": "Action, Adventure, Sci-Fi",
     "rating": "PG-13",
     "director": "Joss Whedon",
     "producers": [
@@ -457,31 +439,29 @@
         "character": "Loki"
       },
       {
+        "name": "Samuel L. Jackson",
+        "character": "Nick Fury"
+      },
+      {
         "name": "Clark Gregg",
-        "character": "Phil Coulson"
+        "character": "Agent Phil Coulson"
       },
       {
         "name": "Cobie Smulders",
         "character": "Maria Hill"
-      },
-      {
-        "name": "Stellan Skarsgård",
-        "character": "Erik Selvig"
-      },
-      {
-        "name": "Samuel L. Jackson",
-        "character": "Nick Fury"
       }
     ],
     "writers": [
       "Joss Whedon"
     ],
     "executiveProducers": [
-      "Louis D’Esposito",
       "Alan Fine",
-      "Victoria Alonso",
+      "Jon Favreau",
+      "Stan Lee",
+      "Louis D’Esposito",
       "Patricia Whitcher",
-      "Stan Lee"
+      "Victoria Alonso",
+      "Jeremy Latcham"
     ],
     "cinematography": "Seamus McGarvey",
     "editors": [
@@ -493,7 +473,8 @@
     "distributor": "Walt Disney Studios Motion Pictures",
     "country": "United States",
     "originalLanguage": "English",
-    "boxOffice": "Approximately US$1.52 billion worldwide"
+    "boxOffice": "Approximately US$1.52 billion worldwide",
+    "score": 8
   },
   {
     "id": "thor-love-and-thunder-2022",
