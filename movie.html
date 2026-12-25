@@ -28,7 +28,7 @@ function credit(label,value){return value?'<div class="credit"><span>'+esc(label
 function render(m){
  document.title=m.title+" — MCU Hub";
  const cast=Array.isArray(m.cast)?m.cast.map(p=>typeof p==="string"?{name:p,character:""}:p):[];
- const castHtml=cast.length?cast.map(p=>'<article class="person" data-actor="'+esc(p.name)+'"><div class="photo-placeholder" aria-hidden="true">'+esc((p.name||"?").split(/\\s+/).map(x=>x[0]||"").slice(0,2).join("").toUpperCase())+'</div><div class="person-body"><div class="person-name">'+esc(p.name)+'</div><div class="character">'+esc(p.character||"Cast")+'</div><div class="photo-credit">Finding licensed photo…</div></div></article>').join(""):'<p class="empty">Cast information has not been added yet.</p>';
+ const castHtml=cast.length?cast.map(p=>'<article class="person" data-actor="'+esc(p.name)+'"><div class="photo-placeholder" aria-hidden="true">'+esc((p.name||"?").split(/\s+/).map(x=>x[0]||"").slice(0,2).join("").toUpperCase())+'</div><div class="person-body"><div class="person-name">'+esc(p.name)+'</div><div class="character">'+esc(p.character||"Cast")+'</div><div class="photo-credit">Finding licensed photo…</div></div></article>').join(""):'<p class="empty">Cast information has not been added yet.</p>';
  const poster=m.poster||FALLBACK;
  const info=[field("Release date",m.releaseDate||m.year),field("Runtime",m.duration),field("Content rating",m.rating),field("Genre",m.genre),field("MCU phase",m.phase?"Phase "+m.phase:""),field("Saga",m.saga),field("Original language",m.originalLanguage),field("Country",m.country),field("Box office",m.boxOffice),field("Production company",m.productionCompany),field("Distributor",m.distributor)];
  const credits=[credit("Director",m.director),credit("Writers",m.writers),credit("Producers",m.producers),credit("Executive producers",m.executiveProducers),credit("Cinematography",m.cinematography),credit("Editors",m.editors),credit("Original music",m.music)].filter(Boolean).join("");
@@ -47,7 +47,7 @@ function render(m){
     const pages=Object.values(data.query?.pages||{});
     const allowed=pages.map(page=>({page,info:page.imageinfo?.[0]})).find(({info})=>{
      const license=info?.extmetadata?.LicenseShortName?.value||"";
-     return info?.thumburl && /(CC0|Public domain|CC BY|CC BY-SA)/i.test(license);
+     return info?.thumburl && /^(CC0|Public domain|CC BY(?:-SA)?(?:\\s|$))/i.test(license.trim());
     });
     if(!allowed) throw Error("No suitable licensed image");
     const info=allowed.info, meta=info.extmetadata||{};
@@ -56,7 +56,7 @@ function render(m){
     const license=clean(meta.LicenseShortName?.value||"Open license");
     const filePage=info.descriptionurl||("https://commons.wikimedia.org/wiki/"+encodeURIComponent(allowed.page.title.replace(/ /g,"_")));
     const photo=document.createElement("img");
-    photo.className="person-photo"; photo.loading="lazy"; photo.alt=name; photo.src=info.thumburl;
+    photo.className="person-photo"; photo.loading="lazy"; photo.alt=name; photo.onerror=()=>{photo.hidden=true;}; photo.src=info.thumburl;
     const placeholder=card.querySelector(".photo-placeholder"); if(placeholder) placeholder.replaceWith(photo);
     const credit=card.querySelector(".photo-credit");
     if(credit) credit.innerHTML='Photo: '+esc(author)+' · <a href="'+esc(filePage)+'" target="_blank" rel="noopener">'+esc(license)+'</a>';
