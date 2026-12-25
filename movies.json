@@ -1,5 +1,209 @@
 [
   {
+    "id": "howard-the-duck-1986",
+    "title": "Howard the Duck",
+    "year": 1986,
+    "quality": "Marvel Legacy",
+    "saga": "Howard the Duck Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Howard ဟာ ကမ္ဘာမြေပေါ်ကို မတော်တဆ ရောက်ရှိလာပြီး လူသားမိတ်ဆွေတစ်ဦးနဲ့အတူ အန္တရာယ်တစ်ခုကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Lucasfilm",
+    "characters": []
+  },
+  {
+    "id": "blade-1998",
+    "title": "Blade",
+    "year": 1998,
+    "quality": "Marvel Legacy",
+    "saga": "Blade Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "လူသားတစ်ဝက်၊ သွေးစုပ်ဖုတ်ကောင်တစ်ဝက်ဖြစ်တဲ့ Blade ဟာ လူသားတွေကို ခြိမ်းခြောက်နေတဲ့ သွေးစုပ်ဖုတ်ကောင်အဖွဲ့ကို တားဆီးဖို့ ကြိုးစားပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "New Line Cinema",
+    "characters": []
+  },
+  {
+    "id": "x-men-2000",
+    "title": "X-Men",
+    "year": 2000,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "စွမ်းအားထူးခြားသူ Mutants တွေဟာ လူ့အဖွဲ့အစည်းရဲ့ ကြောက်ရွံ့မှုနဲ့ ပဋိပက္ခတွေကြားမှာ မိမိတို့ရဲ့နေရာကို ရှာဖွေကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "blade-ii-2002",
+    "title": "Blade II",
+    "year": 2002,
+    "quality": "Marvel Legacy",
+    "saga": "Blade Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Blade ဟာ လူသားတွေနဲ့ သွေးစုပ်ဖုတ်ကောင်တွေကိုပါ ခြိမ်းခြောက်လာတဲ့ အန္တရာယ်အသစ်ကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "New Line Cinema",
+    "characters": []
+  },
+  {
+    "id": "spider-man-2002",
+    "title": "Spider-Man",
+    "year": 2002,
+    "quality": "Marvel Legacy",
+    "saga": "Raimi Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Peter Parker ဟာ ပင့်ကူစွမ်းအားတွေ ရရှိလာပြီး New York မြို့ကို ကာကွယ်တဲ့ Spider-Man ဖြစ်လာပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "daredevil-2003",
+    "title": "Daredevil",
+    "year": 2003,
+    "quality": "Marvel Legacy",
+    "saga": "Fox Daredevil Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "မျက်စိမမြင်ပေမဲ့ အခြားအာရုံခံနိုင်စွမ်းတွေ ထူးခြားတဲ့ Matt Murdock ဟာ ညဘက်မှာ Daredevil အဖြစ် တရားမျှတမှုအတွက် ရပ်တည်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "hulk-2003",
+    "title": "Hulk",
+    "year": 2003,
+    "quality": "Marvel Legacy",
+    "saga": "Ang Lee Hulk Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Bruce Banner ဟာ စမ်းသပ်မှုတစ်ခုရဲ့ အကျိုးဆက်ကြောင့် အင်အားကြီး Hulk အဖြစ် ပြောင်းလဲနိုင်တဲ့ အခြေအနေကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Universal Pictures",
+    "characters": []
+  },
+  {
+    "id": "x2-2003",
+    "title": "X2",
+    "year": 2003,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Mutants တွေကို ပစ်မှတ်ထားတဲ့ အန္တရာယ်ကြီးတစ်ခုကြောင့် X-Men အဖွဲ့ဟာ မမျှော်လင့်ထားတဲ့ မဟာမိတ်တွေနဲ့ ပူးပေါင်းရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "blade-trinity-2004",
+    "title": "Blade: Trinity",
+    "year": 2004,
+    "quality": "Marvel Legacy",
+    "saga": "Blade Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Blade ဟာ လူသားတွေနဲ့ သွေးစုပ်ဖုတ်ကောင်တွေကြား ပဋိပက္ခကို အဆုံးသတ်နိုင်ဖို့ မဟာမိတ်တွေနဲ့ ပူးပေါင်းရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "New Line Cinema",
+    "characters": []
+  },
+  {
+    "id": "spider-man-2-2004",
+    "title": "Spider-Man 2",
+    "year": 2004,
+    "quality": "Marvel Legacy",
+    "saga": "Raimi Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Peter Parker ဟာ ကိုယ်ပိုင်ဘဝနဲ့ Spider-Man တာဝန်ကြား မျှတအောင် ကြိုးစားရင်း Doctor Octopus ကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "the-punisher-2004",
+    "title": "The Punisher",
+    "year": 2004,
+    "quality": "Marvel Legacy",
+    "saga": "Punisher Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Frank Castle ဟာ မိသားစုဆုံးရှုံးမှုနောက်ပိုင်း အတိတ်နဲ့ ဆက်စပ်တဲ့ ရာဇဝတ်ကွန်ရက်ကို ရင်ဆိုင်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Lionsgate",
+    "characters": []
+  },
+  {
+    "id": "elektra-2005",
+    "title": "Elektra",
+    "year": 2005,
+    "quality": "Marvel Legacy",
+    "saga": "Fox Daredevil Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Elektra ဟာ မစ်ရှင်အသစ်တစ်ခုအတွင်း မိမိရဲ့အတိတ်နဲ့ ဆက်စပ်နေတဲ့ ရွေးချယ်မှုတွေကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "fantastic-four-2005",
+    "title": "Fantastic Four",
+    "year": 2005,
+    "quality": "Marvel Legacy",
+    "saga": "Fox Fantastic Four Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "အာကာသမစ်ရှင်တစ်ခုအပြီး စွမ်းအားရရှိလာတဲ့ လူလေးဦးဟာ Fantastic Four အဖွဲ့အဖြစ် ကမ္ဘာကို ကာကွယ်ကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "x-men-last-stand-2006",
+    "title": "X-Men: The Last Stand",
+    "year": 2006,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Mutants တွေရဲ့ စွမ်းအားကို ပြောင်းလဲပေးနိုင်တဲ့ ကုသမှုတစ်ခု ပေါ်လာရာက X-Men အဖွဲ့အတွင်း သဘောထားကွဲလွဲမှုတွေ ဖြစ်လာပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "fantastic-four-rise-silver-surfer-2007",
+    "title": "Fantastic Four: Rise of the Silver Surfer",
+    "year": 2007,
+    "quality": "Marvel Legacy",
+    "saga": "Fox Fantastic Four Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Fantastic Four အဖွဲ့ဟာ ကမ္ဘာမြေကို ခြိမ်းခြောက်လာတဲ့ Silver Surfer နဲ့ အာကာသအန္တရာယ်ကို စုံစမ်းကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "ghost-rider-2007",
+    "title": "Ghost Rider",
+    "year": 2007,
+    "quality": "Marvel Legacy",
+    "saga": "Ghost Rider Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Johnny Blaze ဟာ Ghost Rider အဖြစ် ပြောင်းလဲသွားပြီး မိမိရဲ့ကံကြမ္မာနဲ့ ဆက်စပ်နေတဲ့ အင်အားစုကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "spider-man-3-2007",
+    "title": "Spider-Man 3",
+    "year": 2007,
+    "quality": "Marvel Legacy",
+    "saga": "Raimi Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Peter Parker ဟာ ကိုယ့်အတွင်းစိတ်နဲ့ ဆက်စပ်တဲ့ စိန်ခေါ်မှုတွေအပြင် ရန်သူအသစ်တွေကိုပါ ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
     "id": "iron-man-2008",
     "title": "Iron Man",
     "year": 2008,
@@ -78,6 +282,18 @@
     "characters": [
       "iron-man"
     ]
+  },
+  {
+    "id": "punisher-war-zone-2008",
+    "title": "Punisher: War Zone",
+    "year": 2008,
+    "quality": "Marvel Legacy",
+    "saga": "Punisher Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Frank Castle ဟာ မြို့တွင်းရာဇဝတ်မှုကွန်ရက်ကို တားဆီးဖို့ ဆက်လက်ကြိုးစားပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Lionsgate",
+    "characters": []
   },
   {
     "id": "the-incredible-hulk-2008",
@@ -159,6 +375,18 @@
     ]
   },
   {
+    "id": "x-men-origins-wolverine-2009",
+    "title": "X-Men Origins: Wolverine",
+    "year": 2009,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Wolverine ရဲ့ အတိတ်နဲ့ သူ့ရဲ့စွမ်းအားတွေ ဘယ်လိုဖြစ်ပေါ်လာခဲ့သလဲဆိုတာကို ဖော်ပြထားပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
     "id": "iron-man-2-2010",
     "title": "Iron Man 2",
     "year": 2010,
@@ -234,6 +462,89 @@
     "score": 6.9,
     "characters": [
       "iron-man"
+    ]
+  },
+  {
+    "id": "captain-america-first-avenger-2011",
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "phase": 1,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "124 min",
+    "poster": "https://image.tmdb.org/t/p/w500/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+    "synopsis": "ဒုတိယကမ္ဘာစစ်ကာလမှာ Steve Rogers ဟာ စူပါစစ်သားအစီအစဉ်မှာ ပါဝင်ခွင့်ရပြီး Captain America ဖြစ်လာပါတယ်။ သူဟာ မိတ်ဆွေတွေနဲ့အတူ HYDRA အဖွဲ့ရဲ့ အန္တရာယ်ကို တားဆီးဖို့ ကြိုးပမ်းရင်း သူရဲကောင်းတစ်ဦးအဖြစ် ရပ်တည်လာပါတယ်။",
+    "msg_id": null,
+    "releaseDate": "July 22, 2011",
+    "genre": "Action, Adventure, Sci-Fi",
+    "rating": "PG-13",
+    "director": "Joe Johnston",
+    "producers": [
+      "Kevin Feige"
+    ],
+    "cast": [
+      {
+        "name": "Chris Evans",
+        "character": "Steve Rogers / Captain America"
+      },
+      {
+        "name": "Hayley Atwell",
+        "character": "Peggy Carter"
+      },
+      {
+        "name": "Sebastian Stan",
+        "character": "James Buchanan Barnes / Bucky"
+      },
+      {
+        "name": "Tommy Lee Jones",
+        "character": "Colonel Chester Phillips"
+      },
+      {
+        "name": "Hugo Weaving",
+        "character": "Johann Schmidt / Red Skull"
+      },
+      {
+        "name": "Dominic Cooper",
+        "character": "Howard Stark"
+      },
+      {
+        "name": "Toby Jones",
+        "character": "Arnim Zola"
+      },
+      {
+        "name": "Neal McDonough",
+        "character": "Timothy 'Dum Dum' Dugan"
+      },
+      {
+        "name": "Stanley Tucci",
+        "character": "Dr. Abraham Erskine"
+      }
+    ],
+    "writers": [
+      "Christopher Markus",
+      "Stephen McFeely"
+    ],
+    "executiveProducers": [
+      "Louis D’Esposito",
+      "Alan Fine",
+      "Stan Lee",
+      "David Maisel",
+      "Patricia Whitcher"
+    ],
+    "cinematography": "Shelly Johnson",
+    "editors": [
+      "Jeffrey Ford",
+      "Robert Dalva"
+    ],
+    "music": "Alan Silvestri",
+    "productionCompany": "Marvel Studios",
+    "distributor": "Paramount Pictures",
+    "country": "United States",
+    "originalLanguage": "English",
+    "boxOffice": "Approximately US$370.6 million worldwide",
+    "score": 6.9,
+    "characters": [
+      "captain-america"
     ]
   },
   {
@@ -324,87 +635,40 @@
     ]
   },
   {
-    "id": "captain-america-first-avenger-2011",
-    "title": "Captain America: The First Avenger",
+    "id": "x-men-first-class-2011",
+    "title": "X-Men: First Class",
     "year": 2011,
-    "phase": 1,
-    "saga": "Infinity Saga",
-    "quality": "MCU",
-    "duration": "124 min",
-    "poster": "https://image.tmdb.org/t/p/w500/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
-    "synopsis": "ဒုတိယကမ္ဘာစစ်ကာလမှာ Steve Rogers ဟာ စူပါစစ်သားအစီအစဉ်မှာ ပါဝင်ခွင့်ရပြီး Captain America ဖြစ်လာပါတယ်။ သူဟာ မိတ်ဆွေတွေနဲ့အတူ HYDRA အဖွဲ့ရဲ့ အန္တရာယ်ကို တားဆီးဖို့ ကြိုးပမ်းရင်း သူရဲကောင်းတစ်ဦးအဖြစ် ရပ်တည်လာပါတယ်။",
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Charles Xavier နဲ့ Erik Lehnsherr တို့ဟာ Mutants တွေရဲ့ အနာဂတ်အတွက် မတူညီတဲ့ လမ်းကြောင်းတွေကို ရွေးချယ်လာကြပါတယ်။",
     "msg_id": null,
-    "releaseDate": "July 22, 2011",
-    "genre": "Action, Adventure, Sci-Fi",
-    "rating": "PG-13",
-    "director": "Joe Johnston",
-    "producers": [
-      "Kevin Feige"
-    ],
-    "cast": [
-      {
-        "name": "Chris Evans",
-        "character": "Steve Rogers / Captain America"
-      },
-      {
-        "name": "Hayley Atwell",
-        "character": "Peggy Carter"
-      },
-      {
-        "name": "Sebastian Stan",
-        "character": "James Buchanan Barnes / Bucky"
-      },
-      {
-        "name": "Tommy Lee Jones",
-        "character": "Colonel Chester Phillips"
-      },
-      {
-        "name": "Hugo Weaving",
-        "character": "Johann Schmidt / Red Skull"
-      },
-      {
-        "name": "Dominic Cooper",
-        "character": "Howard Stark"
-      },
-      {
-        "name": "Toby Jones",
-        "character": "Arnim Zola"
-      },
-      {
-        "name": "Neal McDonough",
-        "character": "Timothy 'Dum Dum' Dugan"
-      },
-      {
-        "name": "Stanley Tucci",
-        "character": "Dr. Abraham Erskine"
-      }
-    ],
-    "writers": [
-      "Christopher Markus",
-      "Stephen McFeely"
-    ],
-    "executiveProducers": [
-      "Louis D’Esposito",
-      "Alan Fine",
-      "Stan Lee",
-      "David Maisel",
-      "Patricia Whitcher"
-    ],
-    "cinematography": "Shelly Johnson",
-    "editors": [
-      "Jeffrey Ford",
-      "Robert Dalva"
-    ],
-    "music": "Alan Silvestri",
-    "productionCompany": "Marvel Studios",
-    "distributor": "Paramount Pictures",
-    "country": "United States",
-    "originalLanguage": "English",
-    "boxOffice": "Approximately US$370.6 million worldwide",
-    "score": 6.9,
-    "characters": [
-      "captain-america"
-    ]
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "ghost-rider-spirit-of-vengeance-2012",
+    "title": "Ghost Rider: Spirit of Vengeance",
+    "year": 2012,
+    "quality": "Marvel Legacy",
+    "saga": "Ghost Rider Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Johnny Blaze ဟာ Ghost Rider စွမ်းအားကို ထိန်းချုပ်ဖို့ ကြိုးစားရင်း အန္တရာယ်ကြီးတဲ့ မစ်ရှင်တစ်ခုကို လက်ခံရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "the-amazing-spider-man-2012",
+    "title": "The Amazing Spider-Man",
+    "year": 2012,
+    "quality": "Marvel Legacy",
+    "saga": "Amazing Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Peter Parker ဟာ မိဘတွေရဲ့ လျှို့ဝှက်ချက်တွေကို ရှာဖွေရင်း Spider-Man အဖြစ် မိမိတာဝန်ကို နားလည်လာပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
   },
   {
     "id": "the-avengers-2012",
@@ -499,111 +763,6 @@
     ]
   },
   {
-    "id": "thor-love-and-thunder-2022",
-    "title": "Thor: Love and Thunder",
-    "year": 2022,
-    "phase": 4,
-    "saga": "Multiverse Saga",
-    "quality": "MCU",
-    "duration": "119 min",
-    "poster": "https://image.tmdb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
-    "releaseDate": "July 8, 2022",
-    "genre": "Action-Adventure, Comedy, Fantasy, Romance, Superhero",
-    "rating": "PG-13",
-    "director": "Taika Waititi",
-    "producers": "Kevin Feige, Brad Winderbaum",
-    "cast": [
-      {
-        "name": "Chris Hemsworth",
-        "character": "Thor"
-      },
-      {
-        "name": "Natalie Portman",
-        "character": "Jane Foster / Mighty Thor"
-      },
-      {
-        "name": "Christian Bale",
-        "character": "Gorr the God Butcher"
-      },
-      {
-        "name": "Tessa Thompson",
-        "character": "King Valkyrie"
-      },
-      {
-        "name": "Taika Waititi",
-        "character": "Korg"
-      },
-      {
-        "name": "Russell Crowe",
-        "character": "Zeus"
-      },
-      {
-        "name": "Jaimie Alexander",
-        "character": "Sif"
-      },
-      {
-        "name": "Chris Pratt",
-        "character": "Peter Quill / Star-Lord"
-      },
-      {
-        "name": "Dave Bautista",
-        "character": "Drax"
-      },
-      {
-        "name": "Karen Gillan",
-        "character": "Nebula"
-      },
-      {
-        "name": "Pom Klementieff",
-        "character": "Mantis"
-      },
-      {
-        "name": "Sean Gunn",
-        "character": "Kraglin"
-      },
-      {
-        "name": "Vin Diesel",
-        "character": "Groot (voice)"
-      },
-      {
-        "name": "Bradley Cooper",
-        "character": "Rocket (voice)"
-      },
-      {
-        "name": "Idris Elba",
-        "character": "Heimdall"
-      }
-    ],
-    "synopsis": "Thor ဟာ Avengers အဖွဲ့နဲ့အတူ ကြုံတွေ့ခဲ့ရတဲ့ အဖြစ်အပျက်တွေပြီးနောက် ကိုယ့်ကိုယ်ကို ပြန်လည်ရှာဖွေပြီး စိတ်ငြိမ်းချမ်းမှုရဖို့ ခရီးထွက်ခဲ့ပါတယ်။ ဒါပေမဲ့ နတ်ဘုရားအားလုံးကို ဖျက်ဆီးဖို့ ရည်ရွယ်ထားတဲ့ Gorr the God Butcher ပေါ်လာတဲ့အခါ Thor ဟာ Valkyrie၊ Korg တို့နဲ့အတူ ပြန်လည်တိုက်ပွဲဝင်ရပါတော့တယ်။ ထို့အပြင် Jane Foster ကလည်း Mjolnir ကို ကိုင်ဆောင်နိုင်တဲ့ Mighty Thor အဖြစ် ပြန်လည်ပေါ်ထွက်လာပြီး သူတို့အားလုံးဟာ Gorr ရဲ့ လျှို့ဝှက်ရည်ရွယ်ချက်ကို ဖော်ထုတ်ဖို့ စကြဝဠာခရီးစဉ်တစ်ခုကို စတင်ကြပါတယ်။",
-    "msg_id": null,
-    "writers": [
-      "Taika Waititi",
-      "Jennifer Kaytin Robinson"
-    ],
-    "executiveProducers": [
-      "Louis D’Esposito",
-      "Victoria Alonso",
-      "Brian Chapek",
-      "Todd Hallowell"
-    ],
-    "cinematography": "Barry Idoine",
-    "editors": [
-      "Matthew Schmidt",
-      "Tim Roche",
-      "Jennifer Vecchiarello",
-      "Peter S. Elliot"
-    ],
-    "music": "Michael Giacchino",
-    "productionCompany": "Marvel Studios",
-    "distributor": "Walt Disney Studios Motion Pictures",
-    "country": "United States",
-    "originalLanguage": "English",
-    "boxOffice": "Approximately US$760.9 million worldwide",
-    "characters": [
-      "thor"
-    ]
-  },
-  {
     "id": "iron-man-3-2013",
     "title": "Iron Man 3",
     "year": 2013,
@@ -661,6 +820,18 @@
     ]
   },
   {
+    "id": "the-wolverine-2013",
+    "title": "The Wolverine",
+    "year": 2013,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Wolverine ဟာ ဂျပန်နိုင်ငံမှာ မိမိရဲ့အတိတ်နဲ့ ဆက်စပ်နေတဲ့ စမ်းသပ်မှုတစ်ခုကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
     "id": "thor-the-dark-world-2013",
     "title": "Thor: The Dark World",
     "year": 2013,
@@ -716,6 +887,18 @@
     "characters": [
       "thor"
     ]
+  },
+  {
+    "id": "big-hero-6-2014",
+    "title": "Big Hero 6",
+    "year": 2014,
+    "quality": "Marvel Legacy",
+    "saga": "Big Hero 6 Animated Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Hiro နဲ့ သူ့ရဲ့စက်ရုပ် Baymax တို့ဟာ မိတ်ဆွေတွေနဲ့အတူ San Fransokyo မြို့ကို ကာကွယ်ဖို့ အဖွဲ့ဖွဲ့ကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Walt Disney Animation Studios",
+    "characters": []
   },
   {
     "id": "captain-america-winter-soldier-2014",
@@ -829,6 +1012,86 @@
     "characters": []
   },
   {
+    "id": "the-amazing-spider-man-2-2014",
+    "title": "The Amazing Spider-Man 2",
+    "year": 2014,
+    "quality": "Marvel Legacy",
+    "saga": "Amazing Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Peter Parker ဟာ Electro အပါအဝင် ရန်သူအသစ်တွေကို ရင်ဆိုင်ရင်း သူ့ရဲ့ကိုယ်ပိုင်ဘဝကိုလည်း ထိန်းသိမ်းဖို့ ကြိုးစားပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "x-men-days-of-future-past-2014",
+    "title": "X-Men: Days of Future Past",
+    "year": 2014,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "အနာဂတ်ကို ပြောင်းလဲနိုင်ဖို့ X-Men အဖွဲ့ဟာ အတိတ်နဲ့ အနာဂတ်ကို ဆက်စပ်တဲ့ မစ်ရှင်တစ်ခုကို လုပ်ဆောင်ကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "ant-man-2015",
+    "title": "Ant-Man",
+    "year": 2015,
+    "phase": 2,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "117 min",
+    "poster": "https://image.tmdb.org/t/p/w500/D6e8RJf2qU4wIVW0x0e2E3n2xv.jpg",
+    "synopsis": "အကျဉ်းထောင်က လွတ်မြောက်လာတဲ့ Scott Lang ဟာ Hank Pym ရဲ့ အကူအညီနဲ့ အရွယ်အစားပြောင်းလဲနိုင်တဲ့ Ant-Man ဝတ်စုံကို ဝတ်ဆင်ပြီး အရေးကြီးတဲ့ နည်းပညာတစ်ခုကို ကာကွယ်ဖို့ ကြိုးစားရပါတယ်။",
+    "msg_id": null,
+    "releaseDate": "July 17, 2015",
+    "genre": "Action, Adventure, Comedy, Sci-Fi",
+    "rating": "PG-13",
+    "director": "Peyton Reed",
+    "producers": [
+      "Kevin Feige"
+    ],
+    "cast": [
+      {
+        "name": "Paul Rudd",
+        "character": "Scott Lang / Ant-Man"
+      },
+      {
+        "name": "Michael Douglas",
+        "character": "Hank Pym"
+      },
+      {
+        "name": "Evangeline Lilly",
+        "character": "Hope van Dyne"
+      },
+      {
+        "name": "Corey Stoll",
+        "character": "Darren Cross"
+      },
+      {
+        "name": "Michael Peña",
+        "character": "Luis"
+      },
+      {
+        "name": "Bobby Cannavale",
+        "character": "Paxton"
+      }
+    ],
+    "writers": [
+      "Edgar Wright",
+      "Joe Cornish",
+      "Adam McKay",
+      "Paul Rudd"
+    ],
+    "productionCompany": "Marvel Studios",
+    "distributor": "Walt Disney Studios Motion Pictures",
+    "country": "United States",
+    "originalLanguage": "English",
+    "characters": []
+  },
+  {
     "id": "avengers-age-of-ultron-2015",
     "title": "Avengers: Age of Ultron",
     "year": 2015,
@@ -896,59 +1159,15 @@
     ]
   },
   {
-    "id": "ant-man-2015",
-    "title": "Ant-Man",
+    "id": "fantastic-four-2015",
+    "title": "Fantastic Four-2015",
     "year": 2015,
-    "phase": 2,
-    "saga": "Infinity Saga",
-    "quality": "MCU",
-    "duration": "117 min",
-    "poster": "https://image.tmdb.org/t/p/w500/D6e8RJf2qU4wIVW0x0e2E3n2xv.jpg",
-    "synopsis": "အကျဉ်းထောင်က လွတ်မြောက်လာတဲ့ Scott Lang ဟာ Hank Pym ရဲ့ အကူအညီနဲ့ အရွယ်အစားပြောင်းလဲနိုင်တဲ့ Ant-Man ဝတ်စုံကို ဝတ်ဆင်ပြီး အရေးကြီးတဲ့ နည်းပညာတစ်ခုကို ကာကွယ်ဖို့ ကြိုးစားရပါတယ်။",
+    "quality": "Marvel Legacy",
+    "saga": "Fox Fantastic Four Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "အခြားကမ္ဘာတစ်ခုကို စူးစမ်းတဲ့ လူငယ်သိပ္ပံပညာရှင်တွေဟာ မမျှော်လင့်ထားတဲ့ စွမ်းအားတွေ ရရှိလာကြပါတယ်။",
     "msg_id": null,
-    "releaseDate": "July 17, 2015",
-    "genre": "Action, Adventure, Comedy, Sci-Fi",
-    "rating": "PG-13",
-    "director": "Peyton Reed",
-    "producers": [
-      "Kevin Feige"
-    ],
-    "cast": [
-      {
-        "name": "Paul Rudd",
-        "character": "Scott Lang / Ant-Man"
-      },
-      {
-        "name": "Michael Douglas",
-        "character": "Hank Pym"
-      },
-      {
-        "name": "Evangeline Lilly",
-        "character": "Hope van Dyne"
-      },
-      {
-        "name": "Corey Stoll",
-        "character": "Darren Cross"
-      },
-      {
-        "name": "Michael Peña",
-        "character": "Luis"
-      },
-      {
-        "name": "Bobby Cannavale",
-        "character": "Paxton"
-      }
-    ],
-    "writers": [
-      "Edgar Wright",
-      "Joe Cornish",
-      "Adam McKay",
-      "Paul Rudd"
-    ],
-    "productionCompany": "Marvel Studios",
-    "distributor": "Walt Disney Studios Motion Pictures",
-    "country": "United States",
-    "originalLanguage": "English",
+    "productionCompany": "20th Century Fox",
     "characters": []
   },
   {
@@ -1015,6 +1234,18 @@
     ]
   },
   {
+    "id": "deadpool-2016",
+    "title": "Deadpool",
+    "year": 2016,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Wade Wilson ဟာ Deadpool အဖြစ် ပြောင်းလဲသွားပြီး မိမိဘဝကို ပြောင်းလဲစေခဲ့သူတွေကို ရှာဖွေပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
     "id": "doctor-strange-2016",
     "title": "Doctor Strange",
     "year": 2016,
@@ -1070,6 +1301,18 @@
     "characters": []
   },
   {
+    "id": "x-men-apocalypse-2016",
+    "title": "X-Men: Apocalypse",
+    "year": 2016,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "ရှေးဟောင်း Mutant တစ်ဦး ပြန်လည်နိုးထလာတဲ့အခါ X-Men အဖွဲ့ဟာ ကမ္ဘာ့အနာဂတ်ကို ကာကွယ်ဖို့ စုစည်းကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
     "id": "guardians-of-the-galaxy-vol-2-2017",
     "title": "Guardians of the Galaxy Vol. 2",
     "year": 2017,
@@ -1120,6 +1363,18 @@
     "distributor": "Walt Disney Studios Motion Pictures",
     "country": "United States",
     "originalLanguage": "English",
+    "characters": []
+  },
+  {
+    "id": "logan-2017",
+    "title": "Logan",
+    "year": 2017,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "အနာဂတ်ကာလတစ်ခုမှာ အားနည်းလာတဲ့ Logan ဟာ မိန်းကလေးငယ်တစ်ဦးကို ကာကွယ်ပေးရင်း နောက်ဆုံးခရီးတစ်ခုကို စတင်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
     "characters": []
   },
   {
@@ -1248,56 +1503,56 @@
     ]
   },
   {
-    "id": "black-panther-2018",
-    "title": "Black Panther",
+    "id": "ant-man-and-the-wasp-2018",
+    "title": "Ant-Man and the Wasp",
     "year": 2018,
     "phase": 3,
     "saga": "Infinity Saga",
     "quality": "MCU",
-    "duration": "134 min",
-    "poster": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
-    "synopsis": "ဖခင်ကွယ်လွန်ပြီးနောက် T'Challa ဟာ Wakanda ရဲ့ ဘုရင်နဲ့ Black Panther အဖြစ် တာဝန်ယူရပါတယ်။ နိုင်ငံရဲ့ အနာဂတ်ကို ပြောင်းလဲစေနိုင်တဲ့ စိန်ခေါ်မှုတစ်ခု ပေါ်လာတဲ့အခါ သူ့ရဲ့ ခေါင်းဆောင်မှုကို စမ်းသပ်ခံရပါတယ်။",
+    "duration": "118 min",
+    "poster": "https://image.tmdb.org/t/p/w500/eivQmS3wqzqnQWILHLc4FsEfcXP.jpg",
+    "synopsis": "Scott Lang ဟာ Ant-Man တာဝန်နဲ့ မိသားစုဘဝကို မျှတအောင် ကြိုးစားနေစဉ် Hope van Dyne နဲ့အတူ အရေးကြီးတဲ့ ကယ်ဆယ်ရေးမစ်ရှင်တစ်ခုမှာ ပါဝင်ရပါတယ်။",
     "msg_id": null,
-    "releaseDate": "February 16, 2018",
-    "genre": "Action, Adventure, Sci-Fi",
+    "releaseDate": "July 6, 2018",
+    "genre": "Action, Adventure, Comedy, Sci-Fi",
     "rating": "PG-13",
-    "director": "Ryan Coogler",
+    "director": "Peyton Reed",
     "producers": [
-      "Kevin Feige"
+      "Kevin Feige",
+      "Stephen Broussard"
     ],
     "cast": [
       {
-        "name": "Chadwick Boseman",
-        "character": "T'Challa / Black Panther"
+        "name": "Paul Rudd",
+        "character": "Scott Lang / Ant-Man"
       },
       {
-        "name": "Michael B. Jordan",
-        "character": "Erik Killmonger"
+        "name": "Evangeline Lilly",
+        "character": "Hope van Dyne / Wasp"
       },
       {
-        "name": "Lupita Nyong'o",
-        "character": "Nakia"
+        "name": "Michael Douglas",
+        "character": "Hank Pym"
       },
       {
-        "name": "Danai Gurira",
-        "character": "Okoye"
+        "name": "Michelle Pfeiffer",
+        "character": "Janet van Dyne"
       },
       {
-        "name": "Letitia Wright",
-        "character": "Shuri"
+        "name": "Hannah John-Kamen",
+        "character": "Ghost"
       },
       {
-        "name": "Angela Bassett",
-        "character": "Ramonda"
-      },
-      {
-        "name": "Martin Freeman",
-        "character": "Everett Ross"
+        "name": "Laurence Fishburne",
+        "character": "Bill Foster"
       }
     ],
     "writers": [
-      "Ryan Coogler",
-      "Joe Robert Cole"
+      "Chris McKenna",
+      "Erik Sommers",
+      "Paul Rudd",
+      "Andrew Barrer",
+      "Gabriel Ferrari"
     ],
     "productionCompany": "Marvel Studios",
     "distributor": "Walt Disney Studios Motion Pictures",
@@ -1375,56 +1630,56 @@
     ]
   },
   {
-    "id": "ant-man-and-the-wasp-2018",
-    "title": "Ant-Man and the Wasp",
+    "id": "black-panther-2018",
+    "title": "Black Panther",
     "year": 2018,
     "phase": 3,
     "saga": "Infinity Saga",
     "quality": "MCU",
-    "duration": "118 min",
-    "poster": "https://image.tmdb.org/t/p/w500/eivQmS3wqzqnQWILHLc4FsEfcXP.jpg",
-    "synopsis": "Scott Lang ဟာ Ant-Man တာဝန်နဲ့ မိသားစုဘဝကို မျှတအောင် ကြိုးစားနေစဉ် Hope van Dyne နဲ့အတူ အရေးကြီးတဲ့ ကယ်ဆယ်ရေးမစ်ရှင်တစ်ခုမှာ ပါဝင်ရပါတယ်။",
+    "duration": "134 min",
+    "poster": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+    "synopsis": "ဖခင်ကွယ်လွန်ပြီးနောက် T'Challa ဟာ Wakanda ရဲ့ ဘုရင်နဲ့ Black Panther အဖြစ် တာဝန်ယူရပါတယ်။ နိုင်ငံရဲ့ အနာဂတ်ကို ပြောင်းလဲစေနိုင်တဲ့ စိန်ခေါ်မှုတစ်ခု ပေါ်လာတဲ့အခါ သူ့ရဲ့ ခေါင်းဆောင်မှုကို စမ်းသပ်ခံရပါတယ်။",
     "msg_id": null,
-    "releaseDate": "July 6, 2018",
-    "genre": "Action, Adventure, Comedy, Sci-Fi",
+    "releaseDate": "February 16, 2018",
+    "genre": "Action, Adventure, Sci-Fi",
     "rating": "PG-13",
-    "director": "Peyton Reed",
+    "director": "Ryan Coogler",
     "producers": [
-      "Kevin Feige",
-      "Stephen Broussard"
+      "Kevin Feige"
     ],
     "cast": [
       {
-        "name": "Paul Rudd",
-        "character": "Scott Lang / Ant-Man"
+        "name": "Chadwick Boseman",
+        "character": "T'Challa / Black Panther"
       },
       {
-        "name": "Evangeline Lilly",
-        "character": "Hope van Dyne / Wasp"
+        "name": "Michael B. Jordan",
+        "character": "Erik Killmonger"
       },
       {
-        "name": "Michael Douglas",
-        "character": "Hank Pym"
+        "name": "Lupita Nyong'o",
+        "character": "Nakia"
       },
       {
-        "name": "Michelle Pfeiffer",
-        "character": "Janet van Dyne"
+        "name": "Danai Gurira",
+        "character": "Okoye"
       },
       {
-        "name": "Hannah John-Kamen",
-        "character": "Ghost"
+        "name": "Letitia Wright",
+        "character": "Shuri"
       },
       {
-        "name": "Laurence Fishburne",
-        "character": "Bill Foster"
+        "name": "Angela Bassett",
+        "character": "Ramonda"
+      },
+      {
+        "name": "Martin Freeman",
+        "character": "Everett Ross"
       }
     ],
     "writers": [
-      "Chris McKenna",
-      "Erik Sommers",
-      "Paul Rudd",
-      "Andrew Barrer",
-      "Gabriel Ferrari"
+      "Ryan Coogler",
+      "Joe Robert Cole"
     ],
     "productionCompany": "Marvel Studios",
     "distributor": "Walt Disney Studios Motion Pictures",
@@ -1433,58 +1688,39 @@
     "characters": []
   },
   {
-    "id": "captain-marvel-2019",
-    "title": "Captain Marvel",
-    "year": 2019,
-    "phase": 3,
-    "saga": "Infinity Saga",
-    "quality": "MCU",
-    "duration": "124 min",
-    "poster": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
-    "synopsis": "အတိတ်အမှတ်တရတွေကို ပြန်လည်ရှာဖွေနေတဲ့ Carol Danvers ဟာ ကမ္ဘာမြေပေါ် ရောက်ရှိလာပြီး Skrull နဲ့ Kree တို့ကြားက ပဋိပက္ခရဲ့ အမှန်တရားကို ဖော်ထုတ်လာပါတယ်။",
+    "id": "deadpool-2-2018",
+    "title": "Deadpool 2",
+    "year": 2018,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Deadpool ဟာ အဖွဲ့အသစ်တစ်ခု ဖွဲ့စည်းပြီး လူငယ် Mutant တစ်ဦးရဲ့ အနာဂတ်ကို ကာကွယ်ဖို့ ကြိုးစားပါတယ်။",
     "msg_id": null,
-    "releaseDate": "March 8, 2019",
-    "genre": "Action, Adventure, Sci-Fi",
-    "rating": "PG-13",
-    "director": "Anna Boden, Ryan Fleck",
-    "producers": [
-      "Kevin Feige"
-    ],
-    "cast": [
-      {
-        "name": "Brie Larson",
-        "character": "Carol Danvers / Captain Marvel"
-      },
-      {
-        "name": "Samuel L. Jackson",
-        "character": "Nick Fury"
-      },
-      {
-        "name": "Ben Mendelsohn",
-        "character": "Talos"
-      },
-      {
-        "name": "Jude Law",
-        "character": "Yon-Rogg"
-      },
-      {
-        "name": "Annette Bening",
-        "character": "Mar-Vell"
-      },
-      {
-        "name": "Lashana Lynch",
-        "character": "Maria Rambeau"
-      }
-    ],
-    "writers": [
-      "Anna Boden",
-      "Ryan Fleck",
-      "Geneva Robertson-Dworet"
-    ],
-    "productionCompany": "Marvel Studios",
-    "distributor": "Walt Disney Studios Motion Pictures",
-    "country": "United States",
-    "originalLanguage": "English",
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
+    "id": "spider-man-into-the-spider-verse-2018",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "quality": "Marvel Animation",
+    "saga": "Spider-Verse Animation",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Miles Morales ဟာ Spider-Man ဖြစ်လာပြီး မတူညီတဲ့ ကမ္ဘာတွေက Spider-heroes တွေနဲ့ တွေ့ဆုံရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Sony Pictures Animation",
+    "characters": []
+  },
+  {
+    "id": "venom-2018",
+    "title": "Venom",
+    "year": 2018,
+    "quality": "Marvel Legacy",
+    "saga": "Sony Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "သတင်းထောက် Eddie Brock ဟာ Symbiote တစ်ခုနဲ့ ပေါင်းစည်းသွားပြီး Venom ဖြစ်လာပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
     "characters": []
   },
   {
@@ -1556,6 +1792,73 @@
     ]
   },
   {
+    "id": "captain-marvel-2019",
+    "title": "Captain Marvel",
+    "year": 2019,
+    "phase": 3,
+    "saga": "Infinity Saga",
+    "quality": "MCU",
+    "duration": "124 min",
+    "poster": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+    "synopsis": "အတိတ်အမှတ်တရတွေကို ပြန်လည်ရှာဖွေနေတဲ့ Carol Danvers ဟာ ကမ္ဘာမြေပေါ် ရောက်ရှိလာပြီး Skrull နဲ့ Kree တို့ကြားက ပဋိပက္ခရဲ့ အမှန်တရားကို ဖော်ထုတ်လာပါတယ်။",
+    "msg_id": null,
+    "releaseDate": "March 8, 2019",
+    "genre": "Action, Adventure, Sci-Fi",
+    "rating": "PG-13",
+    "director": "Anna Boden, Ryan Fleck",
+    "producers": [
+      "Kevin Feige"
+    ],
+    "cast": [
+      {
+        "name": "Brie Larson",
+        "character": "Carol Danvers / Captain Marvel"
+      },
+      {
+        "name": "Samuel L. Jackson",
+        "character": "Nick Fury"
+      },
+      {
+        "name": "Ben Mendelsohn",
+        "character": "Talos"
+      },
+      {
+        "name": "Jude Law",
+        "character": "Yon-Rogg"
+      },
+      {
+        "name": "Annette Bening",
+        "character": "Mar-Vell"
+      },
+      {
+        "name": "Lashana Lynch",
+        "character": "Maria Rambeau"
+      }
+    ],
+    "writers": [
+      "Anna Boden",
+      "Ryan Fleck",
+      "Geneva Robertson-Dworet"
+    ],
+    "productionCompany": "Marvel Studios",
+    "distributor": "Walt Disney Studios Motion Pictures",
+    "country": "United States",
+    "originalLanguage": "English",
+    "characters": []
+  },
+  {
+    "id": "dark-phoenix-2019",
+    "title": "Dark Phoenix",
+    "year": 2019,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Jean Grey ရဲ့ စွမ်းအားတွေ ထိန်းချုပ်ရခက်လာတဲ့အခါ X-Men အဖွဲ့ဟာ အခက်အခဲကြီးတစ်ခုကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Fox",
+    "characters": []
+  },
+  {
     "id": "spider-man-far-from-home-2019",
     "title": "Spider-Man: Far From Home",
     "year": 2019,
@@ -1614,6 +1917,18 @@
     ]
   },
   {
+    "id": "the-new-mutants-2020",
+    "title": "The New Mutants",
+    "year": 2020,
+    "quality": "Marvel Legacy",
+    "saga": "Fox X-Men Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "စွမ်းအားအသစ်တွေ ပေါ်ထွက်လာတဲ့ လူငယ် Mutants တွေဟာ လျှို့ဝှက်အဆောက်အအုံတစ်ခုအတွင်း မိမိတို့ရဲ့အခြေအနေကို နားလည်ဖို့ ကြိုးစားကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "20th Century Studios",
+    "characters": []
+  },
+  {
     "id": "black-widow-2021",
     "title": "Black Widow",
     "year": 2021,
@@ -1669,62 +1984,6 @@
     ]
   },
   {
-    "id": "shang-chi-2021",
-    "title": "Shang-Chi and the Legend of the Ten Rings",
-    "year": 2021,
-    "phase": 4,
-    "saga": "Multiverse Saga",
-    "quality": "MCU",
-    "duration": "132 min",
-    "poster": "https://image.tmdb.org/t/p/w500/1BIoJGKbXjdFDAqUEiA2VHqkK1Z.jpg",
-    "synopsis": "သာမန်ဘဝတစ်ခုကို တည်ဆောက်ထားတဲ့ Shang-Chi ဟာ သူ့မိသားစုရဲ့ အတိတ်နဲ့ Ten Rings အဖွဲ့အစည်းကြောင့် ပြန်လည်ပါဝင်ရပြီး ကိုယ့်ရဲ့အမှန်တကယ်လမ်းကြောင်းကို ရှာဖွေရပါတယ်။",
-    "msg_id": null,
-    "releaseDate": "September 3, 2021",
-    "genre": "Action, Adventure, Fantasy",
-    "rating": "PG-13",
-    "director": "Destin Daniel Cretton",
-    "producers": [
-      "Kevin Feige",
-      "Jonathan Schwartz"
-    ],
-    "cast": [
-      {
-        "name": "Simu Liu",
-        "character": "Shaun / Shang-Chi"
-      },
-      {
-        "name": "Awkwafina",
-        "character": "Katy"
-      },
-      {
-        "name": "Tony Leung",
-        "character": "Xu Wenwu"
-      },
-      {
-        "name": "Meng'er Zhang",
-        "character": "Xialing"
-      },
-      {
-        "name": "Fala Chen",
-        "character": "Ying Li"
-      },
-      {
-        "name": "Michelle Yeoh",
-        "character": "Ying Nan"
-      }
-    ],
-    "writers": [
-      "Destin Daniel Cretton",
-      "Dave Callaham",
-      "Andrew Lanham"
-    ],
-    "productionCompany": "Marvel Studios",
-    "distributor": "Walt Disney Studios Motion Pictures",
-    "country": "United States",
-    "originalLanguage": "English",
-    "characters": []
-  },
-  {
     "id": "eternals-2021",
     "title": "Eternals",
     "year": 2021,
@@ -1778,6 +2037,62 @@
       "Patrick Burleigh",
       "Ryan Firpo",
       "Kaz Firpo"
+    ],
+    "productionCompany": "Marvel Studios",
+    "distributor": "Walt Disney Studios Motion Pictures",
+    "country": "United States",
+    "originalLanguage": "English",
+    "characters": []
+  },
+  {
+    "id": "shang-chi-2021",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": 2021,
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "quality": "MCU",
+    "duration": "132 min",
+    "poster": "https://image.tmdb.org/t/p/w500/1BIoJGKbXjdFDAqUEiA2VHqkK1Z.jpg",
+    "synopsis": "သာမန်ဘဝတစ်ခုကို တည်ဆောက်ထားတဲ့ Shang-Chi ဟာ သူ့မိသားစုရဲ့ အတိတ်နဲ့ Ten Rings အဖွဲ့အစည်းကြောင့် ပြန်လည်ပါဝင်ရပြီး ကိုယ့်ရဲ့အမှန်တကယ်လမ်းကြောင်းကို ရှာဖွေရပါတယ်။",
+    "msg_id": null,
+    "releaseDate": "September 3, 2021",
+    "genre": "Action, Adventure, Fantasy",
+    "rating": "PG-13",
+    "director": "Destin Daniel Cretton",
+    "producers": [
+      "Kevin Feige",
+      "Jonathan Schwartz"
+    ],
+    "cast": [
+      {
+        "name": "Simu Liu",
+        "character": "Shaun / Shang-Chi"
+      },
+      {
+        "name": "Awkwafina",
+        "character": "Katy"
+      },
+      {
+        "name": "Tony Leung",
+        "character": "Xu Wenwu"
+      },
+      {
+        "name": "Meng'er Zhang",
+        "character": "Xialing"
+      },
+      {
+        "name": "Fala Chen",
+        "character": "Ying Li"
+      },
+      {
+        "name": "Michelle Yeoh",
+        "character": "Ying Nan"
+      }
+    ],
+    "writers": [
+      "Destin Daniel Cretton",
+      "Dave Callaham",
+      "Andrew Lanham"
     ],
     "productionCompany": "Marvel Studios",
     "distributor": "Walt Disney Studios Motion Pictures",
@@ -1843,56 +2158,15 @@
     ]
   },
   {
-    "id": "doctor-strange-multiverse-of-madness-2022",
-    "title": "Doctor Strange in the Multiverse of Madness",
-    "year": 2022,
-    "phase": 4,
-    "saga": "Multiverse Saga",
-    "quality": "MCU",
-    "duration": "126 min",
-    "poster": "https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg",
-    "synopsis": "Multiverse နဲ့ ဆက်စပ်တဲ့ အန္တရာယ်တစ်ခု ပေါ်ပေါက်လာတဲ့အခါ Doctor Strange ဟာ America Chavez နဲ့အတူ မတူညီတဲ့ ကမ္ဘာတွေကို ဖြတ်သန်းပြီး အဖြေရှာရပါတယ်။",
+    "id": "venom-let-there-be-carnage-2021",
+    "title": "Venom: Let There Be Carnage",
+    "year": 2021,
+    "quality": "Marvel Legacy",
+    "saga": "Sony Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Eddie Brock နဲ့ Venom တို့ဟာ အန္တရာယ်ကြီးတဲ့ Symbiote အသစ် Carnage ကို ရင်ဆိုင်ရပါတယ်။",
     "msg_id": null,
-    "releaseDate": "May 6, 2022",
-    "genre": "Action, Adventure, Fantasy, Horror",
-    "rating": "PG-13",
-    "director": "Sam Raimi",
-    "producers": [
-      "Kevin Feige"
-    ],
-    "cast": [
-      {
-        "name": "Benedict Cumberbatch",
-        "character": "Dr. Stephen Strange"
-      },
-      {
-        "name": "Elizabeth Olsen",
-        "character": "Wanda Maximoff"
-      },
-      {
-        "name": "Xochitl Gomez",
-        "character": "America Chavez"
-      },
-      {
-        "name": "Benedict Wong",
-        "character": "Wong"
-      },
-      {
-        "name": "Rachel McAdams",
-        "character": "Christine Palmer"
-      },
-      {
-        "name": "Chiwetel Ejiofor",
-        "character": "Karl Mordo"
-      }
-    ],
-    "writers": [
-      "Michael Waldron"
-    ],
-    "productionCompany": "Marvel Studios",
-    "distributor": "Walt Disney Studios Motion Pictures",
-    "country": "United States",
-    "originalLanguage": "English",
+    "productionCompany": "Columbia Pictures",
     "characters": []
   },
   {
@@ -1949,6 +2223,176 @@
     "country": "United States",
     "originalLanguage": "English",
     "characters": []
+  },
+  {
+    "id": "doctor-strange-multiverse-of-madness-2022",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "quality": "MCU",
+    "duration": "126 min",
+    "poster": "https://image.tmdb.org/t/p/w500/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg",
+    "synopsis": "Multiverse နဲ့ ဆက်စပ်တဲ့ အန္တရာယ်တစ်ခု ပေါ်ပေါက်လာတဲ့အခါ Doctor Strange ဟာ America Chavez နဲ့အတူ မတူညီတဲ့ ကမ္ဘာတွေကို ဖြတ်သန်းပြီး အဖြေရှာရပါတယ်။",
+    "msg_id": null,
+    "releaseDate": "May 6, 2022",
+    "genre": "Action, Adventure, Fantasy, Horror",
+    "rating": "PG-13",
+    "director": "Sam Raimi",
+    "producers": [
+      "Kevin Feige"
+    ],
+    "cast": [
+      {
+        "name": "Benedict Cumberbatch",
+        "character": "Dr. Stephen Strange"
+      },
+      {
+        "name": "Elizabeth Olsen",
+        "character": "Wanda Maximoff"
+      },
+      {
+        "name": "Xochitl Gomez",
+        "character": "America Chavez"
+      },
+      {
+        "name": "Benedict Wong",
+        "character": "Wong"
+      },
+      {
+        "name": "Rachel McAdams",
+        "character": "Christine Palmer"
+      },
+      {
+        "name": "Chiwetel Ejiofor",
+        "character": "Karl Mordo"
+      }
+    ],
+    "writers": [
+      "Michael Waldron"
+    ],
+    "productionCompany": "Marvel Studios",
+    "distributor": "Walt Disney Studios Motion Pictures",
+    "country": "United States",
+    "originalLanguage": "English",
+    "characters": []
+  },
+  {
+    "id": "morbius-2022",
+    "title": "Morbius",
+    "year": 2022,
+    "quality": "Marvel Legacy",
+    "saga": "Sony Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "ရှားပါးရောဂါကို ကုသဖို့ ကြိုးစားတဲ့ သိပ္ပံပညာရှင် Michael Morbius ဟာ မမျှော်လင့်ထားတဲ့ အပြောင်းအလဲတစ်ခုကို ကြုံတွေ့ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "thor-love-and-thunder-2022",
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "quality": "MCU",
+    "duration": "119 min",
+    "poster": "https://image.tmdb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM.jpg",
+    "releaseDate": "July 8, 2022",
+    "genre": "Action-Adventure, Comedy, Fantasy, Romance, Superhero",
+    "rating": "PG-13",
+    "director": "Taika Waititi",
+    "producers": "Kevin Feige, Brad Winderbaum",
+    "cast": [
+      {
+        "name": "Chris Hemsworth",
+        "character": "Thor"
+      },
+      {
+        "name": "Natalie Portman",
+        "character": "Jane Foster / Mighty Thor"
+      },
+      {
+        "name": "Christian Bale",
+        "character": "Gorr the God Butcher"
+      },
+      {
+        "name": "Tessa Thompson",
+        "character": "King Valkyrie"
+      },
+      {
+        "name": "Taika Waititi",
+        "character": "Korg"
+      },
+      {
+        "name": "Russell Crowe",
+        "character": "Zeus"
+      },
+      {
+        "name": "Jaimie Alexander",
+        "character": "Sif"
+      },
+      {
+        "name": "Chris Pratt",
+        "character": "Peter Quill / Star-Lord"
+      },
+      {
+        "name": "Dave Bautista",
+        "character": "Drax"
+      },
+      {
+        "name": "Karen Gillan",
+        "character": "Nebula"
+      },
+      {
+        "name": "Pom Klementieff",
+        "character": "Mantis"
+      },
+      {
+        "name": "Sean Gunn",
+        "character": "Kraglin"
+      },
+      {
+        "name": "Vin Diesel",
+        "character": "Groot (voice)"
+      },
+      {
+        "name": "Bradley Cooper",
+        "character": "Rocket (voice)"
+      },
+      {
+        "name": "Idris Elba",
+        "character": "Heimdall"
+      }
+    ],
+    "synopsis": "Thor ဟာ Avengers အဖွဲ့နဲ့အတူ ကြုံတွေ့ခဲ့ရတဲ့ အဖြစ်အပျက်တွေပြီးနောက် ကိုယ့်ကိုယ်ကို ပြန်လည်ရှာဖွေပြီး စိတ်ငြိမ်းချမ်းမှုရဖို့ ခရီးထွက်ခဲ့ပါတယ်။ ဒါပေမဲ့ နတ်ဘုရားအားလုံးကို ဖျက်ဆီးဖို့ ရည်ရွယ်ထားတဲ့ Gorr the God Butcher ပေါ်လာတဲ့အခါ Thor ဟာ Valkyrie၊ Korg တို့နဲ့အတူ ပြန်လည်တိုက်ပွဲဝင်ရပါတော့တယ်။ ထို့အပြင် Jane Foster ကလည်း Mjolnir ကို ကိုင်ဆောင်နိုင်တဲ့ Mighty Thor အဖြစ် ပြန်လည်ပေါ်ထွက်လာပြီး သူတို့အားလုံးဟာ Gorr ရဲ့ လျှို့ဝှက်ရည်ရွယ်ချက်ကို ဖော်ထုတ်ဖို့ စကြဝဠာခရီးစဉ်တစ်ခုကို စတင်ကြပါတယ်။",
+    "msg_id": null,
+    "writers": [
+      "Taika Waititi",
+      "Jennifer Kaytin Robinson"
+    ],
+    "executiveProducers": [
+      "Louis D’Esposito",
+      "Victoria Alonso",
+      "Brian Chapek",
+      "Todd Hallowell"
+    ],
+    "cinematography": "Barry Idoine",
+    "editors": [
+      "Matthew Schmidt",
+      "Tim Roche",
+      "Jennifer Vecchiarello",
+      "Peter S. Elliot"
+    ],
+    "music": "Michael Giacchino",
+    "productionCompany": "Marvel Studios",
+    "distributor": "Walt Disney Studios Motion Pictures",
+    "country": "United States",
+    "originalLanguage": "English",
+    "boxOffice": "Approximately US$760.9 million worldwide",
+    "characters": [
+      "thor"
+    ]
   },
   {
     "id": "ant-man-and-the-wasp-quantumania-2023",
@@ -2059,6 +2503,138 @@
     "distributor": "Walt Disney Studios Motion Pictures",
     "country": "United States",
     "originalLanguage": "English",
+    "characters": []
+  },
+  {
+    "id": "spider-man-across-the-spider-verse-2023",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "quality": "Marvel Animation",
+    "saga": "Spider-Verse Animation",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Miles Morales ဟာ Spider-Verse အတွင်း ခရီးသွားရင်း Spider-heroes တွေရဲ့ စည်းမျဉ်းတွေနဲ့ ပဋိပက္ခဖြစ်လာပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Sony Pictures Animation",
+    "characters": []
+  },
+  {
+    "id": "the-marvels-2023",
+    "title": "The Marvels",
+    "year": 2023,
+    "quality": "MCU",
+    "saga": "Multiverse Saga",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Captain Marvel၊ Monica Rambeau နဲ့ Ms. Marvel တို့ရဲ့ စွမ်းအားတွေ ဆက်နွယ်သွားတဲ့အခါ သူတို့သုံးဦး ပူးပေါင်းရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios",
+    "characters": []
+  },
+  {
+    "id": "deadpool-and-wolverine-2024",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "quality": "MCU",
+    "saga": "Multiverse Saga",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Deadpool ဟာ မိမိကမ္ဘာရဲ့ အနာဂတ်ကို ကာကွယ်ဖို့ Wolverine ရဲ့ အကူအညီကို ရယူပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios",
+    "characters": []
+  },
+  {
+    "id": "kraven-the-hunter-2024",
+    "title": "Kraven the Hunter",
+    "year": 2024,
+    "quality": "Marvel Legacy",
+    "saga": "Sony Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Sergei Kravinoff ဟာ မိမိရဲ့ မိသားစုနဲ့ အတိတ်ကြောင့် ဖြစ်လာတဲ့ ပဋိပက္ခတွေကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "madame-web-2024",
+    "title": "Madame Web",
+    "year": 2024,
+    "quality": "Marvel Legacy",
+    "saga": "Sony Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Cassandra Webb ဟာ မိမိရဲ့ အနာဂတ်မြင်နိုင်စွမ်းကို နားလည်လာပြီး လူငယ်သုံးဦးကို ကာကွယ်ဖို့ ကြိုးစားပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "venom-the-last-dance-2024",
+    "title": "Venom: The Last Dance",
+    "year": 2024,
+    "quality": "Marvel Legacy",
+    "saga": "Sony Spider-Man Universe",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Eddie နဲ့ Venom တို့ဟာ နှစ်ဖက်စလုံးက လိုက်လံရှာဖွေမှုတွေကြားမှာ အရေးကြီးတဲ့ ဆုံးဖြတ်ချက်တစ်ခုကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Columbia Pictures",
+    "characters": []
+  },
+  {
+    "id": "captain-america-brave-new-world-2025",
+    "title": "Captain America: Brave New World",
+    "year": 2025,
+    "quality": "MCU",
+    "saga": "Multiverse Saga",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Sam Wilson ဟာ Captain America အဖြစ် နိုင်ငံတကာအဆင့် အဖြစ်အပျက်တစ်ခုအတွင်း ပါဝင်လာပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios",
+    "characters": []
+  },
+  {
+    "id": "fantastic-four-first-steps-2025",
+    "title": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "quality": "MCU",
+    "saga": "Multiverse Saga",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Fantastic Four အဖွဲ့ဟာ retro-futuristic ကမ္ဘာတစ်ခုမှာ Galactus ရဲ့ ခြိမ်းခြောက်မှုကို ရင်ဆိုင်ရပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios",
+    "characters": []
+  },
+  {
+    "id": "thunderbolts-2025",
+    "title": "Thunderbolts*",
+    "year": 2025,
+    "quality": "MCU",
+    "saga": "Multiverse Saga",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "မတူညီတဲ့ အတိတ်နဲ့ ရည်ရွယ်ချက်တွေရှိတဲ့ လူအုပ်စုတစ်စုဟာ အန္တရာယ်ရှိတဲ့ မစ်ရှင်တစ်ခုအတွက် စုစည်းလာကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios",
+    "characters": []
+  },
+  {
+    "id": "avengers-doomsday-2026",
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "quality": "MCU",
+    "saga": "Multiverse Saga",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Avengers နဲ့ မဟာမိတ်သူရဲကောင်းတွေဟာ Doctor Doom နဲ့ ဆက်စပ်တဲ့ ကြီးမားတဲ့ ခြိမ်းခြောက်မှုကို ရင်ဆိုင်ကြပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios",
+    "characters": []
+  },
+  {
+    "id": "spider-man-brand-new-day-2026",
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "quality": "MCU",
+    "saga": "Multiverse Saga",
+    "poster": "assets/fallback-poster.svg",
+    "synopsis": "Peter Parker ရဲ့ Spider-Man ခရီးစဉ်ကို ဆက်လက်ဖော်ပြမယ့် MCU ရုပ်ရှင်ဖြစ်ပါတယ်။",
+    "msg_id": null,
+    "productionCompany": "Marvel Studios / Columbia Pictures",
     "characters": []
   }
 ]
