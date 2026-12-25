@@ -70,5 +70,30 @@
     "poster": "./assets/fallback-poster.svg",
     "synopsis": "Earth's extraordinary heroes are brought together to face a global threat.",
     "msg_id": null
+  },
+  {
+    "id": "thor-love-and-thunder-2022",
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "phase": 4,
+    "saga": "Multiverse Saga",
+    "quality": "MCU",
+    "duration": "119 min",
+    "poster": "https://lumiere-a.akamaihd.net/v1/images/01fe70e80a0ac867c9a9470641df6848_2764x4096_86b89bf5.jpeg?region=0%2C0%2C2764%2C4096",
+    "releaseDate": "July 8, 2022",
+    "genre": "Action-Adventure, Comedy, Fantasy, Romance, Superhero",
+    "rating": "PG-13",
+    "director": "Taika Waititi",
+    "producers": "Kevin Feige, Brad Winderbaum",
+    "cast": [
+      "Chris Hemsworth",
+      "Natalie Portman",
+      "Tessa Thompson",
+      "Christian Bale",
+      "Taika Waititi",
+      "Russell Crowe"
+    ],
+    "synopsis": "Thor ဟာ Avengers အဖွဲ့နဲ့အတူ ကြုံတွေ့ခဲ့ရတဲ့ အဖြစ်အပျက်တွေပြီးနောက် ကိုယ့်ကိုယ်ကို ပြန်လည်ရှာဖွေပြီး စိတ်ငြိမ်းချမ်းမှုရဖို့ ခရီးထွက်ခဲ့ပါတယ်။ ဒါပေမဲ့ နတ်ဘုရားအားလုံးကို ဖျက်ဆီးဖို့ ရည်ရွယ်ထားတဲ့ Gorr the God Butcher ပေါ်လာတဲ့အခါ Thor ဟာ Valkyrie၊ Korg တို့နဲ့အတူ ပြန်လည်တိုက်ပွဲဝင်ရပါတော့တယ်။ ထို့အပြင် Jane Foster ကလည်း Mjolnir ကို ကိုင်ဆောင်နိုင်တဲ့ Mighty Thor အဖြစ် ပြန်လည်ပေါ်ထွက်လာပြီး သူတို့အားလုံးဟာ Gorr ရဲ့ လျှို့ဝှက်ရည်ရွယ်ချက်ကို ဖော်ထုတ်ဖို့ စကြဝဠာခရီးစဉ်တစ်ခုကို စတင်ကြပါတယ်။",
+    "msg_id": null
   }
 ]
