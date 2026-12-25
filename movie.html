@@ -47,7 +47,7 @@ function render(m){
     const pages=Object.values(data.query?.pages||{});
     const allowed=pages.map(page=>({page,info:page.imageinfo?.[0]})).find(({info})=>{
      const license=info?.extmetadata?.LicenseShortName?.value||"";
-     return info?.thumburl && /^(CC0|Public domain|CC BY(?:-SA)?(?:\\s|$))/i.test(license.trim());
+     return info?.thumburl && /^(CC0|Public domain|CC BY(?:-SA)?(?:\s|$))/i.test(license.trim());
     });
     if(!allowed) throw Error("No suitable licensed image");
     const info=allowed.info, meta=info.extmetadata||{};
