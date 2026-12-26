@@ -26,17 +26,56 @@
 @media(max-width:640px){.character-grid{gap:9px}.character-card{flex-basis:70px;width:70px;height:82px;padding:7px 4px}.character-emblem{width:39px;height:39px;flex-basis:39px}.character-card span{font-size:9px}}
 
 
+
+/* One-day Surprise Box event */
+.surprise-event{display:none;padding:22px clamp(18px,5vw,72px) 8px}
+.surprise-poster{position:relative;isolation:isolate;min-height:205px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:26px clamp(20px,5vw,48px);border:1px solid #c99b4b66;border-radius:16px;background:radial-gradient(ellipse at 78% 50%,#65451e80 0%,transparent 38%),linear-gradient(110deg,#17120b 0%,#30200f 48%,#100e0b 100%);box-shadow:inset 0 1px #fff2,0 14px 40px #0008}
+.surprise-poster:before,.surprise-poster:after{content:"";position:absolute;z-index:-1;border:1px solid #d7ad5a55;border-radius:50%;width:290px;height:290px;right:9%;top:50%;transform:translateY(-50%);box-shadow:0 0 0 18px #d7ad5a08,0 0 0 38px #d7ad5a06}
+.surprise-poster:after{width:220px;height:220px;right:calc(9% + 35px);border-color:#f2d18b55}
+.surprise-copy{position:relative;z-index:2;max-width:520px}
+.surprise-kicker{color:#e7c27a;font-size:10px;font-weight:900;letter-spacing:3px;text-transform:uppercase}
+.surprise-title{font:900 clamp(34px,6vw,58px)/.95 'Barlow Condensed',sans-serif;letter-spacing:1px;margin:10px 0;color:#fff2d6;text-shadow:0 3px 18px #e5b75b55}
+.surprise-title span{color:#e9bd67}
+.surprise-desc{margin:0;color:#d0c0a3;font-size:12px;line-height:1.7}
+.surprise-date{display:inline-flex;align-items:center;gap:7px;margin-top:15px;padding:7px 11px;border:1px solid #d8b46b77;border-radius:5px;color:#f0d69d;font-size:9px;font-weight:900;letter-spacing:1.6px}
+.surprise-art{position:relative;flex:0 0 170px;height:150px;display:grid;place-items:center;perspective:600px}
+.surprise-gift{position:relative;width:112px;height:90px;transform:rotateY(-17deg) rotateX(7deg);filter:drop-shadow(0 18px 18px #000b)}
+.surprise-gift-box{position:absolute;left:7px;right:7px;bottom:0;height:68px;border:1px solid #f3d18b;background:linear-gradient(105deg,#7b4b17 0%,#e5b65c 27%,#9b651f 56%,#f2d28b 78%,#6b4218 100%);box-shadow:inset 5px 0 9px #fff3,inset -7px 0 12px #0005}
+.surprise-gift-lid{position:absolute;left:0;right:0;top:18px;height:20px;border:1px solid #f5d995;background:linear-gradient(90deg,#85521b,#f0ca79 34%,#a66d24 65%,#f4d58f);box-shadow:0 4px 9px #0008}
+.surprise-gift-ribbon{position:absolute;z-index:2;left:49px;top:18px;width:17px;height:90px;background:linear-gradient(90deg,#f8e4ae,#fff0c8 45%,#b17a31);box-shadow:0 0 10px #f7d68b55}
+.surprise-gift-bow{position:absolute;z-index:3;left:42px;top:0;width:34px;height:26px;border:6px solid #f2d28b;border-radius:80% 10% 80% 10%;transform:rotate(25deg);box-shadow:13px 1px 0 -2px #c18a3c}
+@media(max-width:560px){.surprise-event{padding:17px 12px 4px}.surprise-poster{min-height:175px;padding:20px 17px;gap:4px}.surprise-art{flex-basis:105px;transform:scale(.78);transform-origin:center right;margin-right:-7px}.surprise-title{font-size:38px}.surprise-desc{font-size:10px}.surprise-poster:before{right:-24%}.surprise-poster:after{right:-12%}}
 </style>
 </head>
 <body>
 <header class="topbar"><a class="brand" href="#" aria-label="MCU Hub home" style="text-decoration:none;color:white">MCU <b>Hub</b></a><nav class="nav"><a href="#catalog">Movies</a></nav><div class="search-wrap" id="searchWrap"><div class="searchbox"><button class="search-toggle" id="searchToggle" type="button" aria-label="Open movie search">⌕</button><input id="search" type="search" placeholder="Search MCU titles..." autocomplete="off" aria-label="Search MCU movies" aria-autocomplete="list" aria-controls="searchResults" aria-expanded="false"></div><div class="search-results" id="searchResults" role="listbox" aria-label="Movie search results"></div></div></header>
 <section class="hero"><div class="hero-inner"><div class="eyebrow">The Marvel Cinematic Universe</div><h1>ONE UNIVERSE.<br><span>ENDLESS STORIES.</span></h1><p>Explore the MCU movie timeline, browse by phase and saga, and discover details for every chapter of the universe.</p><div class="hero-actions"><button class="primary" onclick="document.querySelector('#catalog').scrollIntoView({behavior:'smooth'})">Explore Catalog</button><button class="secondary" onclick="setSaga('All')">View All Movies</button></div></div></section>
+<section class="surprise-event" id="surpriseEvent" aria-label="Surprise Box one-day event">
+  <div class="surprise-poster">
+    <div class="surprise-copy">
+      <div class="surprise-kicker">MCU HUB • SPECIAL EVENT</div>
+      <h2 class="surprise-title">SURPRISE <span>BOX</span></h2>
+      <p class="surprise-desc">A special surprise is waiting. Check the MCU HUB channel today.</p>
+      <div class="surprise-date">✦ ONE DAY ONLY · DEC 26, 2026</div>
+    </div>
+    <div class="surprise-art" aria-hidden="true"><div class="surprise-gift"><div class="surprise-gift-bow"></div><div class="surprise-gift-lid"></div><div class="surprise-gift-box"></div><div class="surprise-gift-ribbon"></div></div></div>
+  </div>
+</section>
 <section class="character-area" aria-label="Browse by character"><div class="character-label">BROWSE BY CHARACTER</div><div class="character-tags" id="characterTags"></div><div class="character-grid" id="characterGrid"></div></section>
 <main class="content" id="catalog"><div class="section-head"><h2>MCU MOVIE COLLECTION</h2><small id="count">Loading catalog…</small></div><div class="movie-grid" id="grid"><div class="empty">Loading movies…</div></div><div class="pagination" id="pagination"></div><div class="page-summary" id="pageSummary"></div></main>
 <footer class="footer"><div class="footer-main"><div class="footer-brand-block"><div class="footer-brand">MCU <b>Hub</b></div><div class="footer-creator">Created &amp; Developed by <strong>Hein Min Khant</strong></div><div class="footer-desc">Explore the Marvel Cinematic Universe — movies, phases, sagas, cast and filmmaking details in one place.</div></div><div><div class="footer-heading">EXPLORE</div><nav class="footer-links"><a href="./index.html">Home</a><a href="./index.html#catalog">All Movies</a><a href="./index.html#phases">MCU Phases</a><a href="./index.html#phases">Sagas</a></nav></div><div><div class="footer-heading">INFORMATION</div><nav class="footer-links"><a href="https://github.com/khantme8-ops/mcu-hub/issues" target="_blank" rel="noopener">Contact</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a></nav></div></div><div class="footer-bottom"><div>© 2026 <strong><span style="color:#fff">MCU</span> <span style="color:var(--red)">HUB</span></strong>. All rights reserved.</div><div>Marvel, MCU and related marks are trademarks of their respective owners. Not affiliated with or endorsed by Marvel Studios or Disney.</div></div></footer>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle"><div class="dialog"><button class="close" id="close" aria-label="Close">×</button><div class="detail"><img class="detail-poster" id="detailPoster" src="./assets/fallback-poster.svg" alt=""><div class="detail-copy"><div class="eyebrow" id="detailEyebrow">MCU FEATURE</div><h2 id="detailTitle">Movie title</h2><div class="detail-meta" id="detailMeta"></div><p id="detailSynopsis"></p><div class="detail-credits" id="detailCredits"></div><div class="modal-actions"><button class="secondary" id="copyLink">Copy Bot Link</button><button class="primary" id="watchLink">Watch via Telegram Bot</button></div><div class="notice">Telegram delivery is available only after the site owner configures a bot for content they own or are authorized to distribute.</div></div></div></div></div><div class="toast" id="toast"></div>
 <script>
 const BOT_USERNAME = "MCU_Hub_Official_Bot";
+function updateSurpriseEvent(){
+ const now = new Date();
+ const localDate = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Yangon",year:"numeric",month:"2-digit",day:"2-digit"}).format(now);
+ const event = document.getElementById("surpriseEvent");
+ if(event) event.style.display = localDate === "2026-12-26" ? "block" : "none";
+}
+updateSurpriseEvent();
+setInterval(updateSurpriseEvent,30000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)updateSurpriseEvent();});
 const FALLBACK_POSTER = "./assets/fallback-poster.svg";
  function makePoster(movie){const title=String(movie.title||"MARVEL MOVIE");let hash=0;for(let i=0;i<title.length;i++)hash=(hash*31+title.charCodeAt(i))>>>0;const hue=hash%360;const safe=title.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="hsl('+hue+',55%,18%)"/><stop offset="1" stop-color="#080808"/></linearGradient><radialGradient id="r"><stop stop-color="hsl('+hue+',90%,55%)" stop-opacity=".7"/><stop offset="1" stop-color="hsl('+hue+',90%,55%)" stop-opacity="0"/></radialGradient></defs><rect width="600" height="900" fill="url(#g)"/><circle cx="430" cy="300" r="330" fill="url(#r)"/><path d="M0 700 600 520v380H0Z" fill="#000" opacity=".35"/><path d="M70 110h460M70 790h460" stroke="hsl('+hue+',90%,65%)" stroke-opacity=".7" stroke-width="3"/><text x="300" y="185" text-anchor="middle" fill="#ddd" font-family="Arial,sans-serif" font-size="20" letter-spacing="8">MCU HUB</text><text x="300" y="610" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="900">'+safe+'</text><text x="300" y="665" text-anchor="middle" fill="#ddd" font-family="Arial,sans-serif" font-size="22">'+String(movie.year||"MARVEL").replace(/[^0-9A-Za-z ]/g,"")+'</text><text x="300" y="745" text-anchor="middle" fill="#aaa" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">MOVIE COLLECTION</text></svg>';return "data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg);}
 let movies = [], activePhase = "All", activeSaga = "All", activeCharacter = "All", activeSearch = "", currentPage = 1;
